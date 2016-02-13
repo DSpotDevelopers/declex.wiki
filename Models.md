@@ -68,5 +68,5 @@ Class<?> useModel() default Model.class;
 
 **See Also:**
 
-* [@LocalDBModel](LocalDbModels)
+* [Locally Stored Models](Locally Stored Models)
 * @ServerModel
