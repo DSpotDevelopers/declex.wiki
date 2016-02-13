@@ -6,7 +6,7 @@ Let's say that we have an annotation that supports formatting in some of it's pa
 
 >"The name of the user is %s; getUserName()"  
 
-This is translated to:
+This is converted to:
 ```java
 String.format("The maximum number is %s", getUserName());
 ```
