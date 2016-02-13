@@ -69,4 +69,4 @@ Class<?> useModel() default Model.class;
 **See Also:**
 
 * [Locally Stored Models](Locally Stored Models)
-* @ServerModel
+* [Server Models](Server Models)
