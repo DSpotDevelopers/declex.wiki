@@ -5,3 +5,6 @@
   + Examples
     - [Locally Stored Models](Locally Stored Models Example)
     - [Server Models](Server Models Example)
+
+* Extras
+ + [Formatted Syntax](Formatted Syntax)
