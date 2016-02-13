@@ -78,7 +78,7 @@ public class ImageActivity extends Activity {
 }
 ```
 
-And of course, you can use the formatted sintax for the query to access any other function or field.
+And of course, you can use the formatted sintax for the query to access to any function or field.
 
 ```java
 @EActivity(R.layout.activity_main)
