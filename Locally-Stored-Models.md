@@ -40,3 +40,7 @@ As an ActiveAndroid Model, you should register the Enhanced class in the Android
         android:name="AA_MODELS"
         android:value="com.example.model.MyModel_"/>
 ```
+
+**See also**
+
+* [Locally Stored Models Example](Locally Stored Models Example)
