@@ -18,7 +18,7 @@ public class LoginActivity extends Activity {
 }
 ```
 
-But what does exactly this code do?... well, in an activity with a Button with id "btnFacebookLogin", when we click on it, we request to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity. 
+But what does exactly this code do?... well, in an activity exists a Button with id "btnFacebookLogin", when we click on it, we request to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity. 
 
 DecleX stands over 4 Pillars: [**Models**](Models), **Actions**, **Views Population and Data Recolection**, and **Events**. 
 
