@@ -12,16 +12,14 @@ public class MyModel extends Model {
 ```
 
 Parameters:
-***
 > Assign a name to the table to be used to store in SQLite... with the empty default value, the name is generated as the plural of the word used in lowercase.
 ```java
 String table() default "";
-```
-<br>
-<br>
+``` 
+***  
+
 **Parameters to the injection using @Model**:
 
-***
 > This value is used as the Where clause for the query in ActiveAndroid. A custom query can be done also starting the text with a "select" statement.
 ```java
 String query() default "";
@@ -32,7 +30,7 @@ String query() default "";
 ```java
 String orderBy() default "";
 ```
-
+***
 
 As an ActiveAndroid Model, you should register the Enhanced class in the Android Manifest file.
 
