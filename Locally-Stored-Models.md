@@ -17,8 +17,8 @@ Parameters:
 ```java
 String table() default "";
 ```
-+
-+
+<br>
+<br>
 **Parameters to the injection using @Model**:
 
 ***
