@@ -26,13 +26,13 @@ MyModel myModel;
 **Parameters**:
 
 ***
-> A parameter to the injection process, a "query" string
+> A parameter to the injection process, this parameters supports [Formatted Syntax](Formatted Syntax)
 ```java
 String query() default "";
 ```
 
 ***
-> A parameter to the injection process, an "orderBy" string
+> A parameter to the injection process, this parameters supports [Formatted Syntax](Formatted Syntax)
 ```java
 String orderBy() default "";
 ```
