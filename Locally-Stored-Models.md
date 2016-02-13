@@ -24,8 +24,8 @@ String table() default "";
 ```java
 String query() default "";
 ```
-
 ***
+
 > This value is used as the orderBy clause for the query in ActiveAndroid
 ```java
 String orderBy() default "";
