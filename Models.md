@@ -1,5 +1,3 @@
-# **Models** #
-
 Models are Enhanced Beans, so they should be annotated with @EBean plus the declaration to make it a model @UseModel. 
 
 
