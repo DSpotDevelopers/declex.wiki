@@ -27,37 +27,37 @@ MyModel myModel;
 
 **Parameters**:
 
------------------
+***
 > A parameter to the injection process, a "query" string
 ```java
 String query() default "";
 ```
 
------------------
+***
 > A parameter to the injection process, an "orderBy" string
 ```java
 String orderBy() default "";
 ```
 
-------------------
+***
 > The load of the field will be done asynchronously, in a different thread.
 ```java
 boolean async() default false;
 ```
 
-------------------
+***
 > The storage of the field will be done asynchronously, in a different thread.
 ```java
 boolean asyncPut() default true;
 ```
 
-------------------
+***
 > The field will be loaded lazily, this method generate a getter for the field, in order to be accessed, it can be done with a reference to the enhanced view, using "get" + the name of the field starting with capital letter.
 ```java
 boolean lazy() default false;
 ```
 
-------------------
+***
 > The load will be done using only the specified Model Annotation. Valid values are @UseModel, @LocalDBModel, @ServerModel
 ```java
 Class<?> useModel() default Model.class;
