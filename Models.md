@@ -1,0 +1,74 @@
+# **Models** #
+
+Models are Enhanced Beans, so they should be annotated with @EBean plus the declaration to make it a model @UseModel. 
+
+
+Basic usage:
+
+```java
+
+@UseModel
+@EBean
+public class MyModel {
+
+}
+```
+
+### **Models injections** ###
+
+Once that you annotate your models you can use them in any AndroidAnnotations Enhanced Component.
+
+Basic model injection:
+
+```java
+@Model
+MyModel myModel;
+```
+
+**Parameters**:
+
+-----------------
+> A parameter to the injection process, a "query" string
+```java
+String query() default "";
+```
+
+-----------------
+> A parameter to the injection process, an "orderBy" string
+```java
+String orderBy() default "";
+```
+
+------------------
+> The load of the field will be done asynchronously, in a different thread.
+```java
+boolean async() default false;
+```
+
+------------------
+> The storage of the field will be done asynchronously, in a different thread.
+```java
+boolean asyncPut() default true;
+```
+
+------------------
+> The field will be loaded lazily, this method generate a getter for the field, in order to be accessed, it can be done with a reference to the enhanced view, using "get" + the name of the field starting with capital letter.
+```java
+boolean lazy() default false;
+```
+
+------------------
+> The load will be done using only the specified Model Annotation. Valid values are @UseModel, @LocalDBModel, @ServerModel
+```java
+Class<?> useModel() default Model.class;
+```
+
+**Example:**
+
+* @Model Example
+
+
+**See Also:**
+
+* [@LocalDBModel](LocalDbModels)
+* @ServerModel
