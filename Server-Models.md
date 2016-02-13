@@ -66,4 +66,4 @@ Class<?> modelClass() default Object.class;
 
 **See Also**
 
-* Server Model Example
+* [Server Model Example](Server Model Example)
