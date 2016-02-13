@@ -18,7 +18,7 @@ public class LoginActivity extends Activity {
 
 But what does exactly this code do?... well, in an activity with a Button with id "btnFacebookLogin", when we click on it, we request to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity. 
 
-DecleX stands over 4 Pillars: **Models**, **Actions**, **Views Population and Data Recolection**, and **Events**. 
+DecleX stands over 4 Pillars: [**Models**](Models), **Actions**, **Views Population and Data Recolection**, and **Events**. 
 
 We use for it many Open Source library, first of all, [AndroidAnnotations](https://github.com/excilys/androidannotations), [ActiveAndroid](https://github.com/pardom/ActiveAndroid), [EventBus](https://github.com/greenrobot/EventBus), [Picasso](http://square.github.io/picasso/), [GSon](https://github.com/google/gson). For sure you have also used this libraries before, they have make us save lot of time, and they helps us make a clear and easy to maintain code... So we proudly include them in our library, to help us achieve the proposed goal.
 
