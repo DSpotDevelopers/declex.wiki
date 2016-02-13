@@ -46,7 +46,6 @@ String[] postHeader() default {""};
 > How to Post the data, two value are available: 
 * PostType.Body: Will send in the body of the POST request a JSON representing the current object.
 * PostType.Fields: Will encode every field in the body of the POST request using a Form Encoded Format, similar to an HTML Form Post.
-
 ```java
 ServerModel.PostType[] postType() default {ServerModel.PostType.Body};
 ``` 
