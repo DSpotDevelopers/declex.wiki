@@ -11,8 +11,10 @@ But instead of words, let's show this in an example... Many of us have implement
 @UseEventBus
 @EActivity(R.layout.activity_login)
 public class LoginActivity extends Activity {
+
     @Action
     S2<FacebookSDKLoginEvent, MainActivity> btnFacebookLogin;
+
 }
 ```
 
