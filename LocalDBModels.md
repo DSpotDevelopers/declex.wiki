@@ -1,4 +1,4 @@
-# **Local DataBase Stored Models** #
+# **Locally Stored Models** #
 
 These models are annotated with @LocalDBModel, they will be automatically loaded and stored to an SQLite databes using ActiveAndroid library.
 
@@ -14,7 +14,7 @@ public class MyModel extends Model {
 ```
 
 Parameters:
--------------
+***
 > Assign a name to the table to be used to store in SQLite... with the empty default value, the name is generated as the plural of the word used in lowercase.
 ```java
 String table() default "";
@@ -22,13 +22,13 @@ String table() default "";
 
 **Parameters to the injection using @Model**:
 
------------------
+***
 > This value is used as the Where clause for the query in ActiveAndroid. A custom query can be done also starting the text with a "select" statement.
 ```java
 String query() default "";
 ```
 
------------------
+***
 > This value is used as the orderBy clause for the query in ActiveAndroid
 ```java
 String orderBy() default "";
