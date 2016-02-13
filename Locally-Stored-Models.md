@@ -1,5 +1,3 @@
-# **Locally Stored Models** #
-
 These models are annotated with @LocalDBModel, they will be automatically loaded and stored to an SQLite databes using ActiveAndroid library.
 
 They should extend from the class com.activeandroid.Model:
