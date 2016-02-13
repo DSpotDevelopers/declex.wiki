@@ -1,0 +1,44 @@
+# **Local DataBase Stored Models** #
+
+These models are annotated with @LocalDBModel, they will be automatically loaded and stored to an SQLite databes using ActiveAndroid library.
+
+They should extend from the class com.activeandroid.Model:
+
+```java
+@LocalDBModels
+@UseModel
+@EBean
+public class MyModel extends Model {
+
+}
+```
+
+Parameters:
+-------------
+> Assign a name to the table to be used to store in SQLite... with the empty default value, the name is generated as the plural of the word used in lowercase.
+```java
+String table() default "";
+```
+
+**Parameters to the injection using @Model**:
+
+-----------------
+> This value is used as the Where clause for the query in ActiveAndroid. A custom query can be done also starting the text with a "select" statement.
+```java
+String query() default "";
+```
+
+-----------------
+> This value is used as the orderBy clause for the query in ActiveAndroid
+```java
+String orderBy() default "";
+```
+
+
+As an ActiveAndroid Model, you should register the Enhanced class in the Android Manifest file.
+
+```xml
+<meta-data
+        android:name="AA_MODELS"
+        android:value="com.example.model.MyModel_"/>
+```
