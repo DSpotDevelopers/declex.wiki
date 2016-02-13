@@ -13,13 +13,13 @@ public class MyModel extends Model {
 ```
 
 Parameters:
-> The base url to the REST Api to be used.
+> The base url to the REST Api to be used. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
 String baseUrl();
 ``` 
 ***  
 
-> A single route or a list of routes that will be accessed with HTTP GET method to download the model. This parameter supports [Formatted Syntax](Formatted Syntax)
+> A single route or a list of routes that will be accessed with HTTP GET method to download the model. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
 String[] get() default {""};
 ``` 
@@ -31,13 +31,13 @@ String[] getHeader() default {""};
 ``` 
 ***  
 
-> A single route or a list of routes that will be accessed with HTTP POST method to upload the model. This parameter supports [Formatted Syntax](Formatted Syntax)
+> A single route or a list of routes that will be accessed with HTTP POST method to upload the model. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
 String[] post() default {""};
 ``` 
 ***  
 
-> Headers to be passed to the routes specified in the "post" parameter. This parameter supports [Formatted Syntax](Formatted Syntax)
+> Headers to be passed to the routes specified in the "post" parameter. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
 String[] postHeader() default {""};
 ``` 
