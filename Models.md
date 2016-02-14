@@ -60,9 +60,10 @@ boolean lazy() default false;
 Class<?> useModel() default Model.class;
 ```
 When injecting the model, if "useModel" is not set, then the Model will be inferred in the following order:
-1 @LocalDBModel
-2 @ServerModel
-3 @UseModel
+>
+1. @LocalDBModel
+2. @ServerModel
+3. @UseModel
 
 **Example:**
 
