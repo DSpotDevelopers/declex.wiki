@@ -3,7 +3,7 @@ Models
 * [@UseModel](Models)
 * [@Model] (Models#models-injections)
 * [@LocalDBModel](Locally Stored Models)
-* @UseLocalDB
+* [@UseLocalDB](Locally-Stored-Models#configuring-the-application-to-use-activeandroid)
 * [@ServerModel](Server Models)
 * @AfterLoad
 * @AfterPut
