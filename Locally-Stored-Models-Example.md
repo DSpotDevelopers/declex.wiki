@@ -87,12 +87,12 @@ public class ImageActivity extends Activity {
     List<User_> users;
 
     public int getMinAge() {
-        //Return the minimum age
+        //Returns the minimum age
     }
 
 
     public int getMaxAge() {
-        //Return the maximum age
+        //Returns the maximum age
     }
 }
 ```
