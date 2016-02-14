@@ -3,7 +3,7 @@
   + [Locally Stored Models](Locally Stored Models)
   + [Server Models](Server Models)
   + Examples
-    - Models Example
+    - [Models Example](Models Example)
     - [Locally Stored Models](Locally Stored Models Example)
     - Server Models
 * Extras
