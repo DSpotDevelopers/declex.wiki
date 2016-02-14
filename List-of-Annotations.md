@@ -1,6 +1,6 @@
 Models
 
-* @UseModel
+* [@UseModel](Models)
 * @Model
 * @LocalDBModel
 * @UseLocalDB
