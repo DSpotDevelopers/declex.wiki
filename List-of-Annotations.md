@@ -1,10 +1,10 @@
 Models
 
 * [@UseModel](Models)
-* @Model
-* @LocalDBModel
+* [@Model] (Models#models-injections)
+* [@LocalDBModel](Locally Stored Models)
 * @UseLocalDB
-* @ServerModel
+* [@ServerModel](Server Models)
 * @AfterLoad
 * @AfterPut
 
