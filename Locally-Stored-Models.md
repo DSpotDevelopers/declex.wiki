@@ -51,8 +51,10 @@ public class MyApplication extends Application {
 }
 ```
 
-**See also**
+**Example**
 
 * [Locally Stored Models Example](Locally Stored Models Example)
+
+**See also**
 
 * <a href="http://www.activeandroid.com/" target="_blank">ActiveAndroid ORM</a>
