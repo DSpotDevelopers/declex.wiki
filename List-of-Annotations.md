@@ -26,7 +26,6 @@ Views Populations and Data Recollection
 Actions
 
 * @Action
-* @Define
 
 Features
 
@@ -40,6 +39,7 @@ Features
 
 Specials
 
+* @Define
 * @PutOnAction
 * @Extension
 * @CopyIgnore
