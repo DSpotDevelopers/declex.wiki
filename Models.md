@@ -55,7 +55,7 @@ boolean lazy() default false;
 ```
 ***
 
-> The load will be done using only the specified Model Annotation. Valid values are @UseModel, @LocalDBModel, @ServerModel
+> <a name="useModel"></a>The load will be done using only the specified Model Annotation. Valid values are @UseModel, @LocalDBModel, @ServerModel
 ```java
 Class<?> useModel() default Model.class;
 ```
