@@ -43,3 +43,5 @@ As an ActiveAndroid Model, you should register the Enhanced class in the Android
 **See also**
 
 * [Locally Stored Models Example](Locally Stored Models Example)
+
+* [ActiveAndroid ORM](http://www.activeandroid.com/)
