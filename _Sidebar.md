@@ -6,5 +6,6 @@
     - [Models Example](Models Example)
     - [Locally Stored Models](Locally Stored Models Example)
     - [Server Models](Server Models Example)
-* Extras
+* Others
+ + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
