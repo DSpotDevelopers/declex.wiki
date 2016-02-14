@@ -62,7 +62,7 @@ Class<?> useModel() default Model.class;
 
 **Example:**
 
-* @Model Example
+* [Models Example](Models Example)
 
 
 **See Also:**
