@@ -30,7 +30,7 @@ public class EnhancedActivity extends Activity {
 }
 ```
 
-We can also inject a List of this models, and instantiate a specific amount of it:
+or we can inject a List of these models, and instantiate a specific amount of them:
 
 
 ```java
