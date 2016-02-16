@@ -4,7 +4,7 @@ DecleX is a library that aims to get closer to the idea of a fully Declarative L
 
 But that's not all! In the last years, we programmers have struggled with new APIs, and most of them become obsolete in a very short period of time so we have to keep learning those APIs again and again. Additionally, they are difficult to understand and frequently we make mistakes by copying from a previous implementation or spending hours in what should be something as easy as a declaration... and that's what DecleX helps to do... reducing lines of codes to just declaring what we want.
 
-But instead of words, let's see this in an example... Most of us have implemented before APIs like Facebook Login for Android, or Google+ Platform for Android... It depends on programmers, but how many lines do we have to write again and again just for implementing those APIs in our applications? With Declex we do it in few lines of code... or better, declarations of what we want to do:
+But instead of words, let's see this in an example... Most of us have implemented APIs like Facebook Login for Android, or Google+ Platform for Android... It depends on programmers, but how many lines do we have to write again and again just to implement those APIs in our applications? With Declex we do it in few lines of code... or better, declarations of what we want to do:
 
 ```java
 @UseFacebookSDK
