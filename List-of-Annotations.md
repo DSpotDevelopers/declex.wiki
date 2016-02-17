@@ -45,4 +45,4 @@ Specials
 * @CopyIgnore
 * @CopyName
 
-Plus all the [List of AndroidAnnotations Annotations](https://github.com/excilys/androidannotations/wiki/AvailableAnnotations)
+Plus all the <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
