@@ -16,7 +16,7 @@ To access to the model fields that are Models, it can be done following the same
 You can Populate three different views:
   1. TextView and any of its subclasses (Ex. EditText). TextViews are populated using the method "setText()", the field that is gonna to be used is automatically cast to an String if it is required.
   2. ImageView and any of its subclasses. ImageViews are populated using <a href="http://square.github.io/picasso/" target="_blank">Picasso library</a>. You can pass as parameter an URL (it'll be downloaded in background by Picasso), an File object, a resource id (ex. R.drawable.image), or a file path.
-  3. AdapterView and any of its subclasses (Ex. ListView, GridView), See [Populating AdapterViews](#populating-adapterviews)
+  3. AdapterView and any of its subclasses (Ex. ListView, GridView, Spinner), See [Populating AdapterViews](#populating-adapterviews)
 
 ### Populating AdapterViews
 
