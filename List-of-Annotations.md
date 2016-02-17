@@ -20,7 +20,7 @@ Events
 
 Views Population and Data Recollection
 
-* @Populator
+* [@Populator](Populating Views)
 * @Recollector
 
 
