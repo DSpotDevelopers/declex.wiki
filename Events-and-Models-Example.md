@@ -70,10 +70,10 @@ Let's explain the code for a better understanding. We injected the current user 
 
 The list "serverFriends" will be used to download the friends from the server, and the list "friends" will show all the friends of the current user that are stored locally in the DataBase.
 
-After the button with ID "btnUpdate" is pressed, the event UpdateButtonClicked will be dispatched; this will trigger the injection of serverFriends that is annotated with @LoadOnEvent, and the friends list is going to be downloaded directly from the server. 
+After the button with ID "btnUpdate" is pressed, the event UpdateButtonClicked will be dispatched; this will trigger the injection of serverFriends that is annotated with [@LoadOnEvent](Events-and-Actions-in-Model-Injection#loadonevent), and the friends list is going to be downloaded directly from the server. 
 
-When the list is successfully downloaded then "serverModelLoaded" method is triggered, here we set "friends" to true, in order to save it in the DB indicating that this user is the current user friend, and we dispatch the event FriendsDownloaded with a message that will be shown to an user with a toast. This action is gonna to save also whole the list friends to the Local Database because "serverFriends" is annotated with @PutOnEvent.
+When the list is successfully downloaded then "serverModelLoaded" method is triggered, here we set "friends" to true, in order to save it in the DB indicating that this user is the current user friend, and we dispatch the event FriendsDownloaded with a message that will be shown with a toast. This action is going to save also the downloaded list to the Local Database because "serverFriends" is annotated with [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent).
 
-Finally after the users are successfully saved locally the method "afterPut" will be triggered, sending a new event named UpdateFriends that will cause the list friends to be reloaded from the DB.
+Finally after the users are successfully saved locally the method "afterPut" will be triggered, sending a new event named UpdateFriends that will cause the list "friends" to be reloaded from the DB because the field it is annotated with [@UpdateOnEvent](Events-and-Actions-in-Model-Injection#updateonevent).
 
-See that is not necessary to pass "useModel=LocalDBModel" to "friends" injection process, because the LocalDBModel annotation has precedence over the ServerDBModel annotation.
+Note that it's not necessary to pass "useModel=LocalDBModel" to "friends" injection process, because the LocalDBModel annotation has precedence over the ServerDBModel annotation.
