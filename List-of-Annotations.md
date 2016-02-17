@@ -18,7 +18,7 @@ Events
 * [@UpdateOnEvent](Events-and-Actions-in-Model-Injection#updateonevent)
 * [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
-Views Populations and Data Recollection
+Views Population and Data Recollection
 
 * @Populator
 * @Recollector
