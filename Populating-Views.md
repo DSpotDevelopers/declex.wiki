@@ -55,7 +55,7 @@ void assignField(View view, Object object) {
 
 ### Populating with primitives or Strings
 
-Primitives and Strings can also be Populators, to use this, you should assign an arbitrary ID to the View that you want populate, then you declare a field matching the same assign Id:
+Primitives and Strings can also be Populators, to use this, you should assign an arbitrary ID to the View that you want to populate, then you declare a field matching the same Id:
 
 ```java
 @UseFacebookSDK
