@@ -7,15 +7,16 @@ Models
 * [@ServerModel](Server Models)
 * [@AfterLoad](Models#methods-after-loading-and-putting-a-model)
 * [@AfterPut](Models#methods-after-loading-and-putting-a-model)
+* [@PutOnAction](Events-and-Actions-in-Model-Injection#putonaction)
 
 Events
 
 * [@Event](Events)
 * [@UseEvents](Events)
 * [@UseEventBus](Events#catching-events)
-* @LoadOnEvent
-* @PutOnEvent
-* @UpdateOnEvent
+* [@LoadOnEvent](Events-and-Actions-in-Model-Injection#loadonevent)
+* [@UpdateOnEvent]((Events-and-Actions-in-Model-Injection#updateonevent)
+* [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
 Views Populations and Data Recollection
 
@@ -40,7 +41,6 @@ Features
 Specials
 
 * @Define
-* @PutOnAction
 * @Extension
 * @CopyIgnore
 * @CopyName
