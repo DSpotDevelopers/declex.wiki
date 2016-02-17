@@ -6,7 +6,7 @@ Events are generated using the @Event annotation
 
 This will create the SomethingHappened event class inside the enclosing class package. 
 
-For adding fields to the generated event, a string should be supply to the annotation, indicated the field name and field class, ex: fieldName: String
+For adding fields to the generated event, a string should be supply to the annotation, indicating the field name and field class, ex: fieldName: String
 ```java
 @Event("fieldName: String") SomethingHappened event;
 ``` 
