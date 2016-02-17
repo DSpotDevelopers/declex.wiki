@@ -8,6 +8,7 @@
     - [Server Models](Server Models Example)
 * [Events](Events)
   + [Events and Actions in Model Injection](Events and Actions in Model Injection)
+  + [Events and Models Example](Events and Models Example)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
