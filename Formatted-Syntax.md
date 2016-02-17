@@ -8,7 +8,7 @@ Let's say that we have an annotation that supports formatting in some of it's pa
 
 This is converted to:
 ```java
-String.format("The maximum number is %s", getUserName());
+String.format("The name of the user is %s", getUserName());
 ```
 
 
