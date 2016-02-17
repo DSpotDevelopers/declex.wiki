@@ -8,8 +8,8 @@ User user;
 
 This will use the methods and fields from the model to populate the data in the user interface. In the user interface, the ID's should be assigned following one of the  next rules:
 
-* The ID should start with the field name plus "_" plus the field or method name. Ex: user_name to populate with user.getName().
-* The ID should start with the field name and then the field or method name starting with a capital letter. Ex: userName to populate with user.getName().
+* The ID should start with the field name plus "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()`.
+* The ID should start with the field name and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()`.
 
 To access to the model fields that are Models, it can be done following the same rules... let's say that the User model has a field named "partner" that it's also an User, and you want to populate a view with the "partner" name, then you assign the id in the layout to the view to be populated as user_partner_name.
 
@@ -30,8 +30,8 @@ List<User> users;
 
 Each of the views in the provided layout (R.layout.item_users in the example) should use one of the following rules:
 
-* The ID should start with the class name in lowercase plus "_" plus the field or method name. Ex: user_name to populate with user.getName() for each use of the list.
-* The ID should start with the field name and then the field or method name starting with a capital letter. Ex: userName to populate with user.getName() for each user of the list.
+* The ID should start with the class name in lowercase plus "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()` for each use of the list.
+* The ID should start with the field name and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()` for each user of the list.
 
 ### Populating different views
 
