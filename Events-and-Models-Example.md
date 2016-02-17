@@ -7,7 +7,6 @@ This is our User Model:
 @ServerModel(
     baseUrl="http://app.user-friends.com",
     get="/friends/%s; query"
-    post="/user"
 )
 @UseModel
 @EBean
