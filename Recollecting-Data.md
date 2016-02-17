@@ -53,7 +53,7 @@ public class EnhancedActivity extends Activity {
 ```
 ### Events and Actions in Model Injection with Recollectors
 
-When a Recollector is applied to a Model, if any Event or Action is used to Load or Update the view, this will result in recollecting the User Interface Components linked to the field by the Recollector. So, in this example, every time that the button btnSave is clicked, all the data written by the user is recollected and save to the model, prior to Putting the method itself.
+When a Recollector is applied to a Model, if any Event or Action is used to Put the model, this will result in recollecting the User Interface Components linked to the field by the Recollector. So, in this example, every time that the button btnSave is clicked, all the data written by the user is recollected and saved to the model, prior to Putting the field itself.
 
 ```java
 @Model
