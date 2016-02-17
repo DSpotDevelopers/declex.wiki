@@ -65,6 +65,10 @@ When injecting the model, if "useModel" is not set, then the Model will be infer
 2. @ServerModel
 3. @UseModel
 
+### **Methods after Loading and Putting a Model** ###
+
+
+
 **Example:**
 
 * [Models Example](Models Example)
@@ -74,3 +78,5 @@ When injecting the model, if "useModel" is not set, then the Model will be infer
 
 * [Locally Stored Models](Locally Stored Models)
 * [Server Models](Server Models)
+* Events and Actions in Model Injection
+* Extensions
