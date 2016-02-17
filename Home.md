@@ -7,7 +7,7 @@ But that's not all! In the last years, we programmers have struggled with new AP
 But instead of words, let's see this in an example... Most of us have implemented APIs like Facebook Login for Android, or Google+ Platform for Android... It depends on programmers, but how many lines do we have to write again and again just to implement those APIs in our applications? With Declex we do it in few lines of code... or better, declarations of what we want to do:
 
 ```java
-@UseFacebookSDK
+@UseFacebookSDK(modelClass=User.class)
 @UseEventBus
 @EActivity(R.layout.activity_login)
 public class LoginActivity extends Activity {
@@ -19,6 +19,22 @@ public class LoginActivity extends Activity {
 ```
 
 But what does exactly this code do?... well, in an activity exists a Button with id "btnFacebookLogin", when we click on it, we request to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity. 
+
+And there's more, all the data of the logged user is stored in a model automatically (User.class), in order to be uploaded to a custom server, or stored locally in a SQLite DB to display the information quickly in the application. Let's say the MainActivity shows all the information of the logged user, so it'll be as easy as declaring:
+
+@EActivity(R.layout.activity_login)
+public class MainActivity extends Activity {
+
+    @Model
+    @Populator
+    User user;
+
+}
+```
+
+This code is enough to display all the user information in the MainActivity (user Image, Name, Email, Age), this is the "power" of the Populators in DecleX.
+
+***
 
 DecleX stands over 4 Pillars: [**Models**](Models), **[Events](Events)**, **Views Population and Data Recollection**, and **Actions**. 
 
