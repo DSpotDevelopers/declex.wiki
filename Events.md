@@ -39,7 +39,7 @@ SomethingHappened_.create().setFieldName("fieldName value").postEvent();
 
 ### Catching events ###
 
-To catch an event in any Enhanced Component, the component should be annotated with @UseEventBus. The event can be catched in an method named "on" + <event class name>. Optionally you can pass as parameters to this method, the fields of the event, or the event class itself
+To catch an event in any Enhanced Component, the component should be annotated with @UseEventBus. The event can be catched in an method named "on" + "event class name". Optionally you can pass as parameters to this method, the fields of the event, or the event class itself
 
 ```java
 @UseEventBus
