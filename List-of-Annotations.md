@@ -15,7 +15,7 @@ Events
 * [@UseEvents](Events)
 * [@UseEventBus](Events#catching-events)
 * [@LoadOnEvent](Events-and-Actions-in-Model-Injection#loadonevent)
-* [@UpdateOnEvent]((Events-and-Actions-in-Model-Injection#updateonevent)
+* [@UpdateOnEvent](Events-and-Actions-in-Model-Injection#updateonevent)
 * [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
 Views Populations and Data Recollection
