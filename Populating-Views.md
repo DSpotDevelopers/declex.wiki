@@ -6,12 +6,12 @@ To populate a view with a model, we annotate the model injected field with @Popu
 User user;
 ```
 
-This will use the methods and fields from the model to populate the data in the user interface. In the user interface, the IDs should be assigned following one of the  next rules:
+This will use the methods and fields from the model to populate the data in the user interface. In the layout, the IDs should be assigned following one of the  next rules:
 
 * The ID should start with the field name plus the symbol "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()`.
 * The ID should start with the field name and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()`.
 
-To access to the model fields that are Models, it can be done following the same rules... let's say that the User model has a field named "partner" that it's also an User, and you want to populate a view with the "partner" name, then you assign the id in the layout to the view to be populated as user_partner_name.
+To access to the model fields that are Models, it can be done following the same rules... let's say that the User model has a field named "partner" that it's also an User, and you want to populate a view with the "partner" name, then you assign the id in the layout to the view to be populated as `user_partner_name`.
 
 DecleX supports populating by default this views:
   1. TextView and any of its subclasses (Ex. EditText). TextViews are populated using the method `setText(String)`, the field that is going to be used is automatically cast to a String if it is required.
@@ -55,12 +55,10 @@ void assignField(View view, Object object) {
 
 ### Populating with primitives or Strings
 
-Primitives and Strings can also be Populators, to use this, you should assign an arbitrary ID to the View that you want to populate, then you declare a field matching the same Id:
+Primitives and Strings can also be populated, to use this, you should assign an arbitrary ID to the View that you want to populate, then you declare a field matching the same Id:
 
 ```java
-@UseFacebookSDK
-@UseEventBus
-@EActivity(R.layout.activity_login)
+@EActivity(R.layout.activity_enhanced)
 public class EnhancedActivity extends Activity {
 
     @Populator
@@ -73,7 +71,7 @@ public class EnhancedActivity extends Activity {
 
 ### Events and Actions in Model Injection with Populators
 
-When a Populator is applied to a Model, if any Event or Action is used to Load or Update the view, this will result in upating the User Interface linked to the field by the Populator. So, in this example, every time that the event `UpdateUIEvent` is dispatched, all the views populated by the injected field user are going to be automatically upated as well.
+When a Populator is applied to a Model, if any Event or Action is used to Load or Update the model, this will result in upating the User Interface linked to the field by the Populator. So, in this example, every time that the event `UpdateUIEvent` is dispatched, all the views populated by the injected field user are going to be automatically upated as well.
 
 ```java
 @Model
