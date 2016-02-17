@@ -11,7 +11,7 @@
   + [Events and Models Example](Events and Models Example)
 * Views Populations and Data Recollection
   + [Populating Views](Populating Views)
-  + Recollecting Data
+  + [Recollecting Data](Recollecting Data)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
