@@ -71,6 +71,19 @@ public class EnhancedActivity extends Activity {
 }
 ```
 
+### Events and Actions in Model Injection with Populators
+
+When a Populator is applied to a Model, if any Event and Action is used to Load or Update the view, this will result in upating the User Interface linked to the field by the Populator. So, in this example, every time that the event `UpdateUIEvent` is dispatched, all the views populated by the injected field user are going to be automatically upated as well.
+
+```java
+@Model
+@Populator
+@UpdateOnEvent(UpdateUIEvent.class)
+User user;
+```
+
+See also [Events and Actions in Model Injection](Events and Actions in Model Injection)
+
 ### Populating properties
 
 As a quick access to populate other properties of a view, you can specify the method name in the id followed by "$" and then the field to use.
