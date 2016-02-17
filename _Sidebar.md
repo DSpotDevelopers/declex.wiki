@@ -7,6 +7,7 @@
     - [Locally Stored Models](Locally Stored Models Example)
     - [Server Models](Server Models Example)
 * [Events](Events)
+  + [Events and Actions in Model Injection](Events and Actions in Model Injection)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
