@@ -103,5 +103,5 @@ void myMethodWhenPut(String query, String orderBy) {
 
 * [Locally Stored Models](Locally Stored Models)
 * [Server Models](Server Models)
-* Events and Actions in Model Injection
+* [Events and Actions in Model Injection](Events and Actions in Model Injection)
 * Extensions
