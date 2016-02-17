@@ -5,8 +5,8 @@ Models
 * [@LocalDBModel](Locally Stored Models)
 * [@UseLocalDB](Locally-Stored-Models#configuring-the-application-to-use-activeandroid)
 * [@ServerModel](Server Models)
-* @AfterLoad
-* @AfterPut
+* [@AfterLoad](Models#methods-after-loading-and-putting-a-model)
+* [@AfterPut](Models#methods-after-loading-and-putting-a-model)
 
 Events
 
