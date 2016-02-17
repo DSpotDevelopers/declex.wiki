@@ -30,8 +30,8 @@ List<User> users;
 
 Each of the views in the provided layout (R.layout.item_users in the example) should use one of the following rules:
 
-* The ID should start with the class name in lowercase plus "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()` for each use of the list.
-* The ID should start with the field name and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()` for each user of the list.
+* The ID should start with the class name in lowercase plus the symbol "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()` for each user in the list.
+* The ID should start with the class name in lowercase and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()` for each user in the list.
 
 ### Populating different views
 
