@@ -10,9 +10,9 @@ Models
 
 Events
 
-* @Event
-* @UseEvents
-* @UseEventBus
+* [@Event](Events)
+* [@UseEvents](Events)
+* [@UseEventBus](Events#catching-events)
 * @LoadOnEvent
 * @PutOnEvent
 * @UpdateOnEvent
