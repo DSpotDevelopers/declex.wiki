@@ -6,7 +6,7 @@ To populate a view with a model, we annotate the model injected field with @Popu
 User user;
 ```
 
-This will use the methods and fields from the model to populate the data in the user interface. In the user interface, the ID's should be assigned following one of the  next rules:
+This will use the methods and fields from the model to populate the data in the user interface. In the user interface, the IDs should be assigned following one of the  next rules:
 
 * The ID should start with the field name plus "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()`.
 * The ID should start with the field name and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()`.
