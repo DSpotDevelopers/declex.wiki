@@ -20,7 +20,7 @@ public class LoginActivity extends Activity {
 
 But what does exactly this code do?... well, in an activity exists a Button with id "btnFacebookLogin", when we click on it, we request to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity. 
 
-And there's more, all the data of the logged user is stored in a model automatically (User.class), in order to be uploaded to a custom server, or stored locally in a SQLite DB to display the information quickly in the application. Let's say the MainActivity shows all the information of the logged user, so it'll be as easy as declaring:
+And there's more, all the data of the logged user is stored in a model automatically (User.class), in order to be uploaded to a custom server, or stored locally in a SQLite DB to display the information quickly in the application (both actions can be handled automatically by DecleX simply providing the Model as in the example). Let's say the MainActivity shows all the information of the logged user, so it'll be as easy as declaring:
 
 ```java
 @EActivity(R.layout.activity_login)
