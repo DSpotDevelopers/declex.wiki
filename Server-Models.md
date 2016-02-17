@@ -63,6 +63,19 @@ Class<?> modelClass() default Object.class;
 ``` 
 ***  
 
+### Method executed when the model is successfully downloaded
+
+When a field is injected successfully from a Server Model (it means that the information was downloaded from the Server Successfully), a method named "serverModelLoaded" is triggered. This method is totally optional.
+
+```java
+void serverModelLoaded(String query, String orderBy) {
+
+}
+```
+
+The string parameters "query" and "orderBy" are totally optional, so you can omit one or both of them, the only important thing is that the first parameter is the "query" passed to the @Model annotation when injecting the class, and the second is the "orderBy" parameter. 
+
+
 **Example**
 
 * [Server Models Example](Server Models Example)
