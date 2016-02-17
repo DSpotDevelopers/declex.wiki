@@ -22,6 +22,7 @@ But what does exactly this code do?... well, in an activity exists a Button with
 
 And there's more, all the data of the logged user is stored in a model automatically (User.class), in order to be uploaded to a custom server, or stored locally in a SQLite DB to display the information quickly in the application. Let's say the MainActivity shows all the information of the logged user, so it'll be as easy as declaring:
 
+```java
 @EActivity(R.layout.activity_login)
 public class MainActivity extends Activity {
 
