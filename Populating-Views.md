@@ -35,7 +35,7 @@ Each of the views in the provided layout (R.layout.item_users in the example) sh
 
 ### Populating different views
 
-If you want to populate a different view, then you should declared a method named "assignField" in your Enhanced Component.
+If you want to populate a different view, then you should declare a method named "assignField" in your Enhanced Component.
 
 ```java
 public void assignField(View view, Object value) {
@@ -43,7 +43,7 @@ public void assignField(View view, Object value) {
 }
 ```
 
-For instance, if we have a WebView and we want to Populated with a specific field of our injected model, we have to declare a method similar to this:
+For instance, if we have a WebView and we want to populate with a specific field of our injected model, we have to declare a method similar to this:
 
 ```java
 void assignField(View view, Object object) {
