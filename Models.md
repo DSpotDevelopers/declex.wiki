@@ -95,6 +95,8 @@ void myMethodWhenPut(String query, String orderBy) {
 }
 ```
 
+>Important! When you are injecting a List of models, the methods afterLoad and afterPut will be called only on the first element of the list.
+
 **Example:**
 
 * [Models Example](Models Example)
