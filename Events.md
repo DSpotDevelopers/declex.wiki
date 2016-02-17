@@ -53,3 +53,6 @@ public class MyActivity extends Activity {
 }
 ```
 
+**See also:**
+
+* [Events and Actions in Model Injection](Events and Actions in Model Injection)
