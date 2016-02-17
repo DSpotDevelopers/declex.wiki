@@ -1,51 +1,80 @@
-Let's say we have an User Model, and a List of Friends, and once that we add a new user to the system, update our friends list. 
+Let's say we have an User Model, and a List of Friends, and once that we add a new user to the system, we need to update our friends list. We'll have a button in our activity to update the users via a network operation, and then we'll send an event to update the friends list. 
 
-We'll have a service that will receive the new user information (let's say from GCM):
+This is our User Model:
 
 ```java
-@EService
-public class GcmIntentService extends IntentService {
-    @Override
-	protected void onHandleIntent(Intent intent) {
-	    Bundle extras = intent.getExtras();
-	    GoogleCloudMessaging gcm = GoogleCloudMessaging.getInstance(this);
-		String messageType = gcm.getMessageType(intent);
+@LocalDBModel
+@ServerModel(
+    baseUrl="http://app.user-friends.com",
+    get="/friends/%s; query"
+    post="/user"
+)
+@UseModel
+@EBean
+public class User extends Model {
+    @Event("message: String") FriendsDownloaded event1;
+    @Event UpdateFriends event2;
 
-		if (!extras.isEmpty()) // has effect of unparcelling Bundle
-			if (GoogleCloudMessaging.MESSAGE_TYPE_MESSAGE.equals(messageType)) {
+    int remote_id;  //ID of the user in the server
 
-				try {
-					if (extras.containsKey("Object")) {
-						String event = extras.getString("Object");
-						Gson gson = new Gson();
-						GCMEvent gcmEvent = gson.fromJson(event, GCMEvent.class);
+    String name;
+    String email;
+    int age;
 
-                        switch (gcmEvent.getType()) {
-                            case new_notification:
-                            case notification:
-                                Notification_ notification = new Gson().fromJson(gcmEvent.getObject(), Notification_.class);
-                                notification.save();
+    boolean friends;  //Indicates that the user is a friend of the logged user.
+    boolean current; //Indicates that the user is the logged in user.
 
-                                UpdateUIEvent_.post();
+    void serverModelLoaded(String query) {
+        friends = true;
+        FriendsDownloaded_.create("User " + query + " friends downloaded successfully!").postEvent();
+    }
 
-                                if (notification.getToUser().equals(user.getRemoteId()) &&
-                                    gcmEvent.getType().equals(GCMEvent.Types.new_notification)) {
-                                    pushNotify(notification);
-                                }
+    void afterPut() {
+        UpdateFriends_.post();
+    }
+}
 
-                                break;
+```
 
-                            case user:
-                                User_ user = new Gson().fromJson(gcmEvent.getObject(), User_.class);
+And the code for our activity:
 
-                                new Delete().from(User_.class).execute();
-                                new Delete().from(Partner_.class).execute();
-                                new Delete().from(Address_.class).execute();
-                                user.putModel_("", "");
+```java
+@UseEventBus
+@EActivity(R.layout.activity_main)
+public class EnhancedActivity extends Activity {
+    @Event UpdateButtonClicked event;
 
-                                UpdateUIEvent_.post();
-                        }
+    @Model(query="current=1")
+    User_ currentUser;
 
+    @Model(query="friends=1")
+    @UpdateOnEvent(UpdateFriends.class)
+    List<User_> friends;
 
+    @Model(query="%s; currentUser.getRemoteId()", async=true, useModel=ServerModel.class)
+    @LoadOnEvent(UpdateButtonClicked.class)
+    @PutOnEvent(FriendsDownloaded.class)
+    List<User_> serverFriends;
+
+    @Click
+    void btnUpdate() {
+       UpdateButtonClicked_.post();
+    }
+
+    void onFriendsDownloaded(String message) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
+    }
 }
 ```
+
+Let's explain the code for a better understanding. We injected the current user in the field "currentUser". 
+
+The list "serverFriends" will be used to download the friends from the server, and the list "friends" will show all the friends of the current user that are stored locally in the DataBase.
+
+After the button with ID "btnUpdate" is pressed, the event UpdateButtonClicked will be dispatched; this will trigger the injection of serverFriends that is annotated with @LoadOnEvent, and the friends list is going to be downloaded directly from the server. 
+
+When the list is successfully downloaded then "serverModelLoaded" method is triggered, here we set "friends" to true, in order to save it in the DB indicating that this user is the current user friend, and we dispatch the event FriendsDownloaded with a message that will be shown to an user with a toast. This action is gonna to save also whole the list friends to the Local Database because "serverFriends" is annotated with @PutOnEvent.
+
+Finally after the users are successfully saved locally the method "afterPut" will be triggered, sending a new event named UpdateFriends that will cause the list friends to be reloaded from the DB.
+
+See that is not necessary to pass "useModel=LocalDBModel" to "friends" injection process, because the LocalDBModel annotation has precedence over the ServerDBModel annotation.
