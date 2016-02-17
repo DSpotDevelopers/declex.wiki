@@ -11,3 +11,7 @@ This annotation takes as parameter an event class. It will put the field when an
 
 ### @PutOnAction
 This annotation takes as parameter an Id. It will put the field when the view with the provided Id be clicked. 
+
+**See also**
+
+* [Events and Models Example](Events and Models Example)
