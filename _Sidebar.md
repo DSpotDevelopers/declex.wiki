@@ -9,6 +9,8 @@
 * [Events](Events)
   + [Events and Actions in Model Injection](Events and Actions in Model Injection)
   + [Events and Models Example](Events and Models Example)
+* Views Populations and Data Recollection
+  + [Populating a view with models](Populating a view with models)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
