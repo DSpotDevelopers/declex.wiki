@@ -25,7 +25,7 @@ public class User extends Model {
 
 ```
 
-Let's create the user and send it to the back-end when the user clicks a button with id `btnSaveUser`:
+Let's create the user and send it to the back-end when the user clicks a button with id "btnSaveUser":
 
 ```java
 @EActivity(R.layout.activity_save_user)
