@@ -25,7 +25,7 @@ public class User extends Model {
 
 ```
 
-Let's create the user and send it to the back-end when the user clicks a button with id "btnSaveUser":
+Let's create the user and send it to the back-end when the user clicks a button with id `btnSaveUser`:
 
 ```java
 @EActivity(R.layout.activity_save_user)
@@ -43,7 +43,7 @@ public class SaveUserActivity extends Activity {
 }
 ```
 
-See that we pass to our @Model annotation a parameter "useModel", with this we indicate what action to use to inject the Model, since our class can be inferred in blank (useModel=UseModel.class), or from the server (userModel=ServerModel.class). See also ["useModel" parameter](Models#useModel)
+See that we pass to our @Model annotation a parameter "useModel", with this we indicate what action to use to inject the Model, since our class can be inferred in blank `useModel=UseModel.class`, or from the server `userModel=ServerModel.class`. See also ["useModel" parameter](Models#useModel)
 
 Let's say that we have an activity that shows the information of an user, when we open the activity we pass to it an extra argument, the user_id, so we can load the user information from the server easily:
 
