@@ -33,7 +33,7 @@ public class MainActivity extends Activity {
 }
 ```
 
-This code is enough to display all the user information in the MainActivity (user Image, Name, Email, Age), this is the "power" of the Populators in DecleX.
+This code is enough to display all the user information in the MainActivity (user Image, Name, Email, Age), this shows how easy and powerful is populating views with DecleX.
 
 ***
 
