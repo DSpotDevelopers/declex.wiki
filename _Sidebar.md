@@ -12,6 +12,7 @@
 * Views Populations and Data Recollection
   + [Populating Views](Populating Views)
   + [Recollecting Data](Recollecting Data)
+* [Actions](Actions)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
