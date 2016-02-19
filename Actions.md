@@ -9,7 +9,7 @@ Actions in DecleX are initiated by:
 
 ### Available Actions
 
-All the examples below will use the field named "btnAction", so it is assumed that in the visual interface exists a button with that Id that will fire the actions once the user click it.
+>All the examples below will use a field named "btnAction", so it is assumed that in the visual interface exists a button with that Id that will fire the actions once the user click it.
 
 
 **Enhanced Activities**
