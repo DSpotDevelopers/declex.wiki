@@ -8,9 +8,9 @@ There's several structures you can use to control your actions execution:
 
 Actions in DecleX are initiated by: 
 
-* The User Interface
-* Events
-* Existing Methods 
+* [The User Interface](#the-user-interface)
+* [Events](#events)
+* [Existing Methods ](#existing-methods)
 
 There's a set of available actions in DecleX
 
@@ -66,6 +66,61 @@ MainActivity btnAction;
 ```
 
 In the conditional can be any valid boolean expression.
+
+## Action Types
+
+The name of the field used to declared the action, indicates how to initiate the action
+
+### The User Interface
+
+** On View Clicked **
+
+To indicate that action will be initiate when a view is Clicked in the user interface, you should end your field name with "Clicked"
+
+```java
+@Action
+MainActivity btnActionClicked;
+```
+
+In this action you have access to the variable `view` that represents the View that was clicked. This can be used for performing more operations over the View itself:
+
+```java
+@Action("view.setEnabled(false);")
+MainActivity btnActionClicked;
+```
+
+>By default, if you simply write your view Id (Ex. "btnAction") it's going to be assumed that the action is initiated by a click over that view. There's also a set of other terminations that can be used for this, this are all the available terminations:
+>
++ "Click"
++ "_click"
++ "Clicked"
++ "_clicked"
++ "Press"
++ "_press"
++ "Pressed"
++ "_pressed"
+
+** On View Long Clicked **
+
+To indicate that action will be initiate when a view is Long Clicked in the user interface, you should end your field name with "LongClicked"
+
+```java
+@Action
+MainActivity btnActionLongClicked;
+```
+
+In this action you have access to the variable `view` that represents the View that was clicked. 
+
+>There's also a set of other terminations that can be used for this, this are all the available terminations:
+>
++ "LongClick"
++ "_longclick"
++ "LongClicked"
++ "_longclicked"
++ "LongPress"
++ "_longpress"
++ "LongPressed"
++ "_longpressed"
 
 ## Available Actions
 
