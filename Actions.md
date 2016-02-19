@@ -57,6 +57,7 @@ void doSomethingBefore() {
 To execute the action under certain condition, you should end the logical parameter with the symbol "?"
 
 >This code will start the activity only if startEnabled is true. See [Enhanced Activities](#enhanced-activities).
+
 ```java
 boolean startEnabled;
 
