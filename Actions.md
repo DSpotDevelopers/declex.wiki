@@ -158,14 +158,14 @@ public class ProfileActivity extends Activity {
 
 >There's also a set of other terminations that can be used for this, these are all the available terminations:
 >
-+ "Menu"
-+ "_menu"
-+ "MenuItem"
-+ "_menuitem"
-
-### On Events
-
-### Existing Methods
++ "ItemClick"
++ "_itemclick"
++ "ItemClicked"
++ "_itemclicked"
++ "ItemPress"
++ "_itempress"
++ "ItemPressed"
++ "_itempressed"
 
 **Action Bar Menu**
 
@@ -177,18 +177,16 @@ To indicate that an action will be initiate when an the Menu is Clicked in the u
 @Action
 MainActivity mainMenu;
 ```
-
 >There's also a set of other terminations that can be used for this, these are all the available terminations:
 >
-+ "ItemClick"
-+ "_itemclick"
-+ "ItemClicked"
-+ "_itemclicked"
-+ "ItemPress"
-+ "_itempress"
-+ "ItemPressed"
-+ "_itempressed"
++ "Menu"
++ "_menu"
++ "MenuItem"
++ "_menuitem"
 
+### On Events
+
+### Existing Methods
 
 ## Available Actions
 
