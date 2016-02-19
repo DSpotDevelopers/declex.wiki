@@ -171,7 +171,7 @@ public class ProfileActivity extends Activity {
 
 To indicate that an action will be initiate when an the Menu is Clicked in the user interface, you should end your field name with "Menu"
 
->In this example a after the user press the menu with id 
+>In this example MainActivity is started after the user press the menu with id "main"
 
 ```java
 @Action
