@@ -1,0 +1,44 @@
+### Action Parameters
+
+Action parameters are passed directly in a string. When an action accept more than one parameter, this can be provided in the same string separating each parameter by "$" or by "->".
+
+>This code reload `users` field with a new `orderBy` and `query` parameter. See [Models](#models).
+
+```java
+@Model
+@Populator(R.id.item_user)
+List<User> users;
+
+@Action("orderBy=age -> query = age > 20 $users)
+GetModel btnAction;
+```
+
+### Executing java code
+
+You can execute java code in the action, this permits that you call any existing method or perform any action prior or after the action execution. If you want that the code be executed before the action, you should write: ";"+code+";". For the code to be executed after the action simply end the line with ";"
+
+>This code will run `doSomethingBefore()` method, then will start MainActivity and will run `finish()` method. See [Enhanced Activities](#enhanced-activities)
+
+```java
+@Action(";doSomethingBefore(); -> finish();")
+MainActivity btnAction;
+
+void doSomethingBefore() {
+
+}
+```
+
+### Conditionals
+
+To execute the action under certain condition, you should end the logical parameter with the symbol "?"
+
+>This code will start the activity only if startEnabled is true. See [Enhanced Activities](#enhanced-activities).
+
+```java
+boolean startEnabled;
+
+@Action("startEnabled? -> finish();")
+MainActivity btnAction;
+```
+
+In the conditional can be any valid boolean expression.
