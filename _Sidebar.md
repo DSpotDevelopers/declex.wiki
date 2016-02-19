@@ -13,6 +13,8 @@
   + [Populating Views](Populating Views)
   + [Recollecting Data](Recollecting Data)
 * [Actions](Actions)
+  + [About Flow Control](About Flow Control)
+  + [Action Types](Action Types)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
