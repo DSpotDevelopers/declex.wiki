@@ -1,29 +1,77 @@
 Actions define the flow of the application once they have been fired. How it is exactly triggered the action depends of the name assigned to the field. By default, if the name doesn't contain a keyword to one of the 3 action types, then it is assumed that the action is a layout ID and it is executed in the OnClick event, but if such ID is not found, the action is treated as initiated by a method or a Firable Action.
 
+There's several structures you can use to control your actions execution:
+
+* [Action Parameters](#action-parameters)
+* [Executing java code](#executing-java-code)
+* [Conditionals](#conditionals)
+
 Actions in DecleX are initiated by: 
 
-1. The User Interface
-2. Events
-3. Existing Methods 
+* The User Interface
+* Events
+* Existing Methods 
 
 There's a set of available actions in DecleX
 
-* [Enhanced Activities](#eactivity)
-* [Enhanced Fragments](#efragment)
-* [Events](#event)
-* [Models](#model)
-* [Android Components](#acomponent)
+* [Enhanced Activities](#enhanced-activities)
+* [Enhanced Fragments](#enhanced-fragments)
+* [Events](#events)
+* [Models](#models)
+* [Android Components](#android-components)
+
+## About Flow Control
 
 ### Action Parameters
 
 Action parameters are passed directly in a string. When an action accept more than one parameter, this can be provided in the same string separating each parameter by "$" or by "->".
 
-### Available Actions
+>This code reload `users` field with a new `orderBy` and `query` parameter. See [Models](#models).
+
+```java
+@Model
+@Populator(R.id.item_user)
+List<User> users;
+
+@Action("orderBy=age -> query = age > 20 $users)
+GetModel btnAction;
+```
+
+### Executing java code
+
+You can execute java code in the action, this permits that you call any existing method or perform any action prior or after the action execution. If you want that the code be executed before the action, you should write: ";"+code+";". For the code to be executed after the action simply end the line with ";"
+
+>This code will run `doSomethingBefore()` method, then will start MainActivity and will run `finish()` method. See [Enhanced Activities](#enhanced-activities)
+
+```java
+@Action(";doSomethingBefore(); -> finish();")
+MainActivity btnAction;
+
+void doSomethingBefore() {
+
+}
+```
+
+### Conditionals
+
+To execute the action under certain condition, you should end the logical parameter with the symbol "?"
+
+>This code will start the activity only if startEnabled is true. See [Enhanced Activities](#enhanced-activities).
+```java
+boolean startEnabled;
+
+@Action("startEnabled? -> finish();")
+MainActivity btnAction;
+```
+
+In the conditional can be any valid boolean expression.
+
+## Available Actions
 
 >All the examples below will use a field named "btnAction", so it is assumed that in the visual interface exists a button with that Id that will fire the actions once the user click it.
 
 
-<a name="eactivity">**Enhanced Activities**</a>
+### Enhanced Activities
 
 Any enhanced activity can be used in an action. The Activity will be automatically opened when the action is fired:
 ```java
@@ -56,7 +104,7 @@ To provide any of these argument use the "flags" keyword, or "action" keyword. Y
 EnhancedActivity btnAction;
 ```
 
-<a name="efragment">**Enhanced Fragments**</a>
+### Enhanced Fragments
 
 Any enhanced fragment can be used in an action. The Fragment will be automatically shown when the action is fired. It is assumed the current activity contains a Layout to hold the fragment with ID `R.id.container`
 
@@ -81,7 +129,7 @@ EnhancedFragment btnAction;
 ```
 
 
-<a name="event">**Events**</a>
+### Events
 
 Any event can be fired with an action
 
@@ -102,7 +150,7 @@ MyEvent btnAction;
 ```
 
 
-<a name="model">**Models**</a>
+### Models
 
 Models can be Loaded and Put with an action. You should provide the field name of the model:
 
@@ -140,9 +188,9 @@ GetModel btnAction;
 
 >Important! The "query" and "orderBy" parameters should be provided before the field name.
 
-<a name="acomponent">**Android Components**</a>
+### Android Components
 
-*Toast*
+**Toast**
 
 Toast can easily be shown by an action:
 
@@ -151,7 +199,7 @@ Toast can easily be shown by an action:
 Toast btnAction;
 ```
 
-*AlertDialog and ProgressDialog*
+**AlertDialog and ProgressDialog**
 
 Alert and Progress Dialogs can be easily constructed and displayed by an action:
 
@@ -162,6 +210,7 @@ AlertDialog btnAction;
 @Action("message=\"Saving Data...\"")
 ProgressDialog btnAction;
 ```
+***
 
 You can assign any Android Component to an existing variable using the symbol "="
 
