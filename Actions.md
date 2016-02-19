@@ -141,6 +141,40 @@ GetModel btnAction;
 >Important! The "query" and "orderBy" parameters should be provided before the field name.
 
 <a name="acomponent">**Android Components**</a>
-AlertDialog
-ProgressDialog
-Toast
+
+*Toast*
+
+Toast can easily be shown by an action:
+
+```java
+@Action("Hello World!")
+Toast btnAction;
+```
+
+*AlertDialog and ProgressDialog*
+
+Alert and Progress Dialogs can be easily constructed and displayed by an action:
+
+```java
+@Action("message=\"Hello World\"")
+AlertDialog btnAction;
+
+@Action("message=\"Saving Data...\"")
+ProgressDialog btnAction;
+```
+
+You can assign any Android Component to an existing variable using the symbol "="
+
+```java
+Dialog dialog;
+
+@Action("message=\"Hello World\" -> =dialog")
+AlertDialog btnAction;
+```
+
+And you can also assign to a "virtual variable" using the symbol ":" in order to be used later in another action
+
+```java
+@Action("message=\"Hello World\" -> :dialog")
+AlertDialog btnAction;
+```
