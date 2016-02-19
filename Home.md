@@ -41,7 +41,7 @@ DecleX stands over 4 Pillars:
   * [**Models**](Models)
   * [**Events**](Events)
   * **[Views Population](Populating Views) and [Data Recollection](Recollecting Data)**
-  * **Actions**. 
+  * **[Actions](Actions)**. 
 
 We’ve used many Open Source Libraries, first of all [AndroidAnnotations](https://github.com/excilys/androidannotations), [ActiveAndroid](https://github.com/pardom/ActiveAndroid), [EventBus](https://github.com/greenrobot/EventBus), [Picasso](http://square.github.io/picasso/), [GSon](https://github.com/google/gson). For sure you have used some of those libraries before and definitely they helped us to save a lot of time, besides that they help us to make the code cleaner and easier to maintain. So proudly we have included them into our library, helping us to achieve our goals.
 
