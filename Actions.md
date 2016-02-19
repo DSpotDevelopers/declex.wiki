@@ -9,8 +9,8 @@ There's several structures you can use to control your actions execution:
 Actions in DecleX are initiated by: 
 
 * [The User Interface](#the-user-interface)
-* [Events](#events)
-* [Existing Methods ](#existing-methods)
+* [On Events](#on-events)
+* [Existing Methods](#existing-methods)
 
 There's a set of available actions in DecleX
 
@@ -73,7 +73,7 @@ The name of the field used to declared the action, indicates how to initiate the
 
 ### The User Interface
 
-** On View Clicked **
+**On View Clicked**
 
 To indicate that action will be initiate when a view is Clicked in the user interface, you should end your field name with "Clicked"
 
@@ -89,7 +89,7 @@ In this action you have access to the variable `view` that represents the View t
 MainActivity btnActionClicked;
 ```
 
->By default, if you simply write your view Id (Ex. "btnAction") it's going to be assumed that the action is initiated by a click over that view. There's also a set of other terminations that can be used for this, this are all the available terminations:
+>By default, if you simply write your view Id (Ex. "btnAction") it's going to be assumed that the action is initiated by a click over that view. There's also a set of other terminations that can be used for this, these are all the available terminations:
 >
 + "Click"
 + "_click"
@@ -100,7 +100,7 @@ MainActivity btnActionClicked;
 + "Pressed"
 + "_pressed"
 
-** On View Long Clicked **
+**On View Long Clicked**
 
 To indicate that action will be initiate when a view is Long Clicked in the user interface, you should end your field name with "LongClicked"
 
@@ -111,7 +111,7 @@ MainActivity btnActionLongClicked;
 
 In this action you have access to the variable `view` that represents the View that was clicked. 
 
->There's also a set of other terminations that can be used for this, this are all the available terminations:
+>There's also a set of other terminations that can be used for this, these are all the available terminations:
 >
 + "LongClick"
 + "_longclick"
@@ -123,7 +123,7 @@ In this action you have access to the variable `view` that represents the View t
 + "_longpressed"
 
 
-** On Item Clicked **
+**On Item Clicked**
 
 To indicate that an action will be initiate when an item of an AdapterView (Ex. ListView, GridView, Spinner) is Clicked in the user interface, you should end your field name with "ItemClicked"
 
@@ -156,7 +156,29 @@ public class ProfileActivity extends Activity {
 
 ```
 
->There's also a set of other terminations that can be used for this, this are all the available terminations:
+>There's also a set of other terminations that can be used for this, these are all the available terminations:
+>
++ "Menu"
++ "_menu"
++ "MenuItem"
++ "_menuitem"
+
+### On Events
+
+### Existing Methods
+
+**Action Bar Menu**
+
+To indicate that an action will be initiate when an the Menu is Clicked in the user interface, you should end your field name with "Menu"
+
+>In this example a after the user press the menu with id 
+
+```java
+@Action
+MainActivity mainMenu;
+```
+
+>There's also a set of other terminations that can be used for this, these are all the available terminations:
 >
 + "ItemClick"
 + "_itemclick"
@@ -166,6 +188,7 @@ public class ProfileActivity extends Activity {
 + "_itempress"
 + "ItemPressed"
 + "_itempressed"
+
 
 ## Available Actions
 
