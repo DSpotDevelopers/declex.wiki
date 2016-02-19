@@ -12,10 +12,10 @@
 * Views Populations and Data Recollection
   + [Populating Views](Populating Views)
   + [Recollecting Data](Recollecting Data)
-  + [Available Actions](Available Actions)
 * [Actions](Actions)
   + [About Flow Control](About Flow Control)
   + [Action Types](Action Types)
+  + [Available Actions](Available Actions)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
