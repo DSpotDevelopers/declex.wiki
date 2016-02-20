@@ -44,6 +44,6 @@ public void someMethod() {
 }
 ```
 
-**See Also**
+**Example**
 
 * [Action Sequences Example](Action Sequences Example)
