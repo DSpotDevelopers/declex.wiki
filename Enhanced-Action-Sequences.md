@@ -57,6 +57,7 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
     };
 }
 ```
+***
 `runOnUiThread`: If set to true, the action will be executed on the Ui Thread.
 ```java
 @Action
