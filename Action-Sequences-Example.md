@@ -3,7 +3,8 @@ In this example, when a button with Id `btnUpload` is pressed, a Modal named `up
 ```java
 @ServerModel(
     baseUrl = "http://example.com/",
-    post = "/data"
+    post = "/data",
+    model = "this"
 )
 @EBean
 public class UploadData {
