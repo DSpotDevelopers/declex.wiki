@@ -24,7 +24,7 @@ UploadData uploadData;
 @Action({
     "message=\"Uploading Data\" -> :uploadingDialog",
     "uploadData",
-    "ui:;savingDialog.dismiss() -> uploadData.isSuccessful()?? -> "Data uploaded successfully"
+    "ui:;savingDialog.dismiss() -> uploadData.isSuccessful()?? -> Data uploaded successfully"
     "An error occurred while uploading the data"
 })
 S3<ProgressDialog, PutModel, Toast, Toast> btnUpload;
