@@ -129,8 +129,8 @@ In this action you have access to the variable `event` representing the arrived 
 >In this example, when the event `ShowMessage` arrives, it is shown a `Toast` with the message field:
 
 ```java
-@Event
-ShowMessage event;
+@Event("message: String")
+ShowMessage showMessageEvent;
 
 @Action("event.getMessage()")
 Toast onShowMessage;
