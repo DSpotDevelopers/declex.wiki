@@ -16,10 +16,11 @@ In Sequences you can end the conditionals with `??` or `!?`, this will give acce
 * `??` This will Execute the current action if the condition is satisfied, if not, it'll execute the second action.
 * `!?` This will Execute the current action if the condition is satisfied, if not, it'll execute the second action. But with the difference that after executing the current action, if it's successful, the next action will be executed as well.
 
-You can executed java code before or after the sequence is started, or make logical tests adding action starting with the symbol "#". This can be very useful to access variable that are not available inside the sequences.
+You can also execute java code before or after the sequence is started, or make logical tests adding action starting with the symbol "#". This can be very useful to access variable that are not available inside the sequences.
 
 ```java
 @Action({
+   "#;event.performOperation();",
    "#event.isSuccessful()??",
    "Everything is OK",
    "Something were wrong"
