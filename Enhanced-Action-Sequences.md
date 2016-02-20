@@ -75,3 +75,24 @@ void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
     };
 }
 ```
+***
+`run(), run(EAction)`: This methods run the action itself, if an `EAction` is passed like parameter, then this will set the `next` parameter for the next action to execute.
+```java
+@Action
+void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
+    toast.action.setText("Saving object");
+    toast.run();   
+>
+    toast.runOnUiThread = true;
+    toast.controller = new Controller<Toast>() {
+        @Override
+        public void before(Toast toast) {
+            if (model.isSaved()) {
+                toast.setText("Model has been saved");
+            } else {
+                toast.setText("Model couldn't be saved");
+            }
+        }
+    };
+}
+```
