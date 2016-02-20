@@ -1,10 +1,10 @@
-The name of the field used to declared the action, indicates how to initiate the action
+The name of the field use to declare the action, indicates the type of the action
 
 ### The User Interface
 
 **On View Clicked**
 
-To indicate that action will be initiate when a view is Clicked in the user interface, you should end your field name with "Clicked"
+To indicate that an action will be initiate when a view is Clicked in the user interface, you should end your field name with "Clicked"
 
 ```java
 @Action
@@ -122,6 +122,18 @@ To indicate that an action will be initiate when an Event is dispatched you shou
 ```java
 @Action
 MainActivity onStartActivity;
+```
+
+In this action you have access to the variable `event` representing the arrived event:
+
+>In this example, when the event `ShowMessage` arrives, it is shown a `Toast` with the message field:
+
+```java
+@Event
+ShowMessage event;
+
+@Action("event.getMessage()")
+Toast onShowMessage;
 ```
 >There's also a set of other terminations that can be used for this, but you should always start the name with "on", these are all the available terminations:
 >
