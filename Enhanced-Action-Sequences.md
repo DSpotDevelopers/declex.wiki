@@ -13,7 +13,7 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
 
 ### EAction object
 
-EAction object has a set of field that simplifies the control of the overall action.
+EAction object has a set of fields that simplify the control of the overall action.
 
 >`action`: Represents the action itself, it can be used to initialize parameters of the action:
 ```java
@@ -23,10 +23,8 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
 }
 ```
 ***
->`controller`: Represents the controller object that can be used to dynamically change the action behavior:
+`controller`: Represents the controller object that can be used to dynamically change the action behavior
 ```java
-boolean isSuccessful;
-
 @Action
 void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
     toast.controller = new Controller<Toast>() {
@@ -36,6 +34,41 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
                 toast.setText("Action OK");
             } else {
                 toast.setText("Action ERROR");
+            }
+        }
+    };
+}
+```
+***
+`next`: Represents the next `EAction1 that's going to be executed. Setting this parameter can change the flow of the Sequence. You can also set to null if you want to avoid executing more actions
+```java
+@Action
+void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
+    toast.controller = new Controller<Toast>() {
+        @Override
+        public void before(EAction<Toast> toast) {
+            if (isSuccessful) {
+                toast.action.setText("Action OK");
+            } else {
+                toast.action.setText("Action ERROR");
+                toast.next = null; //This will avoid to start the MainActivity
+            }
+        }
+    };
+}
+```
+`runOnUiThread`: If set to true, the action will be executed on the Ui Thread.
+```java
+@Action
+void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
+    toast.runOnUiThread = true;
+    toast.controller = new Controller<Toast>() {
+        @Override
+        public void before(Toast toast) {
+            if (model.isSaved()) {
+                toast.setText("Model has been saved");
+            } else {
+                toast.setText("Model couldn't be saved");
             }
         }
     };
