@@ -17,6 +17,7 @@
   + [Action Types](Action Types)
   + [Available Actions](Available Actions)
   + [Action Sequences](Action Sequences)
+  + [Enhanced Action Sequences](Enhanced Action Sequences)
   + Examples
     - [Action Sequences](Action Sequences Example)
 * Others
