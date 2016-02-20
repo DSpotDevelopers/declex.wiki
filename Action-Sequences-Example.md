@@ -32,3 +32,31 @@ S3<ProgressDialog, PutModel, Toast, Toast> btnUpload;
 
 See that by default, putting a model will be executed asynchronously in a background Thread, because of it, before showing the Toast we change to the UI Thread starting the declaration with "ui" because a Toast can be shown only in the UI Thread, if not an exception will be thrown.
 
+### Same Example with Enhanced Actions Sequences
+
+To do exactly the same with an Enhanced Actions Sequence:
+
+```java
+@Action
+void btnUpload(
+    final EAction<ProgressDialog> dialog, 
+    EAction<PutModel> $uploadData, 
+    EAction<Toast> toast
+) {
+    dialog.action.setMessage("Uploading Data");
+
+    toast.runOnUI = true;
+    toast.controller = new Controller<Toast>() {
+        @Override
+        public before(Toast toast) {
+            dialog.action.dismiss();
+
+            if (uploadData.isSuccessful()) {
+                toast.setMessage("Data uploaded successfully");
+            } else {
+                toast.setMessage("An error occurred while uploading the data");
+            }
+        }
+    }
+}
+```
