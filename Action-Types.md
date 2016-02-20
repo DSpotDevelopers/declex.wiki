@@ -115,4 +115,31 @@ MainActivity mainMenu;
 
 ### On Events
 
+To indicate that an action will be initiate when an Event is dispatched you should start your field with the name "on". 
+
+>In this example MainActivity is started when the event "StartActivity" arrives:
+
+```java
+@Action
+MainActivity onStartActivity;
+```
+>There's also a set of other terminations that can be used for this, but you should always start the name with "on", these are all the available terminations:
+>
++ "Event"
++ "_event"
+
+
 ### Existing Methods
+
+To indicate that an action will be initiate when a method is executed you should write the method name and end the name with "Method". 
+
+>In this example MainActivity is started when the "onCreate" is executed:
+
+```java
+@Action
+MainActivity onCreateMethod;
+```
+>If you write only the method name, and it doesn't exists a layout Id with that name, the action will be fired also when the method is executed There's also a set of other terminations that can be used for this, these are all the available terminations:
+>
++ "Method"
++ "_method"
