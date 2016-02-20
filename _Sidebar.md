@@ -17,6 +17,8 @@
   + [Action Types](Action Types)
   + [Available Actions](Available Actions)
   + [Action Sequences](Action Sequences)
+  + Examples
+    - [Action Sequences](Action Sequences Example)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
