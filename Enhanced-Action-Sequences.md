@@ -4,10 +4,12 @@ Enhanced Action Sequences are implemented annotating a Method with @Action. They
 
 The name of the method should follow the same rules explained in [Action Types](Action Types). Each Action have to be passed in the parameter with an `EAction` object:
 
+```java
 @Action
 void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
 
 }
+```
 
 ### EAction object
 
