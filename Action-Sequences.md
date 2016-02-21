@@ -1,6 +1,4 @@
->Information! Action Sequences shows a way to easily implement a sequence of actions, it improve also the performance of the overall action, but the Actions in this way can be difficult to understand specially when adding several control structures, in such case we recommend to use our [Enhanced Action Sequences Syntax](Enhanced Action Sequences)
-
-To execute an action after another (depending of the weather was successful the previous action), it is used a Sequences of Actions.
+To execute an action after another (depending of the weather was successful the previous action), it is used Sequences of Actions.
 
 The general form of a Sequence is:
 
