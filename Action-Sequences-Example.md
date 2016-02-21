@@ -1,4 +1,4 @@
-In this example, when a button with Id `btnUpload` is pressed, a Modal named `uploadData` is put to upload data to a server, sending `query=all` . After the upload, in the UI Thread, it is tested `isSuccessful()` method to check if the Data was successfully uploaded and display a Toast depending of it. 
+Let's declare the model that we're going to use in this example:
 
 ```java
 @ServerModel(
@@ -16,6 +16,8 @@ public class UploadData {
     }
 }
 ```
+
+In this example, when a button with Id `btnUpload` is pressed, a Modal named `uploadData` is put to upload data to a server, sending `query=all` . After the upload, in the UI Thread, it is tested `isSuccessful()` method to check if the Data was successfully uploaded and display a Toast depending of it. 
 
 ```java
 @Model(lazy=true)
