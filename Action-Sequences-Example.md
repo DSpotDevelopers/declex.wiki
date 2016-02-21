@@ -1,9 +1,9 @@
-In this example, when a button with Id `btnUpload` is pressed, a Modal named `uploadData` is put to upload data to a server. After the upload, in the UI Thread, it is test `isSuccessful()` method to check if the Data was successfully uploaded and display a Toast depending of it. 
+In this example, when a button with Id `btnUpload` is pressed, a Modal named `uploadData` is put to upload data to a server, sending `query=all` . After the upload, in the UI Thread, it is tested `isSuccessful()` method to check if the Data was successfully uploaded and display a Toast depending of it. 
 
 ```java
 @ServerModel(
     baseUrl = "http://example.com/",
-    post = "/data",
+    post = "/data?query=%s; query",
     model = "this"
 )
 @EBean
@@ -23,7 +23,7 @@ UploadData uploadData;
 
 @Action({
     "message=\"Uploading Data\" -> :uploadingDialog",
-    "uploadData",
+    "query=all $uploadData",
     "ui:;savingDialog.dismiss() -> uploadData.isSuccessful()?? -> Data uploaded successfully"
     "An error occurred while uploading the data"
 })
@@ -44,6 +44,8 @@ void btnUpload(
     EAction<Toast> toast
 ) {
     dialog.action.setMessage("Uploading Data");
+
+    $uploadData.action.query = "all";
 
     toast.runOnUI = true;
     toast.controller = new Controller<Toast>() {
