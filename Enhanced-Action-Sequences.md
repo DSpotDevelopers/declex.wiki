@@ -96,3 +96,5 @@ void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
     };
 }
 ```
+
+### Controller<Model> Object
