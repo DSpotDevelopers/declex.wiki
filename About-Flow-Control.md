@@ -2,14 +2,14 @@
 
 Action parameters are passed directly in a string. When an action accept more than one parameter, this can be provided in the same string separating each parameter by "$" or by "->".
 
->This code reload `users` field with a new `orderBy` and `query` parameter. See [Models](#models).
+>This code reloads `users` field with a new `orderBy` and `query` parameter. See [Models](#models).
 
 ```java
 @Model
 @Populator(R.id.item_user)
 List<User> users;
 
-@Action("orderBy=age -> query = age > 20 $users)
+@Action("orderBy=age -> query = age > 20 $users")
 GetModel btnAction;
 ```
 
@@ -17,7 +17,7 @@ GetModel btnAction;
 
 You can execute java code in the action, this permits that you call any existing method or perform any action prior or after the action execution. If you want that the code be executed before the action, you should write: ";"+code+";". For the code to be executed after the action simply end the line with ";"
 
->This code will run `doSomethingBefore()` method, then will start MainActivity and will run `finish()` method. See [Enhanced Activities](#enhanced-activities)
+>This code will run `doSomethingBefore()` method, then it'll start MainActivity and it will run `finish()` method. See [Enhanced Activities](#enhanced-activities)
 
 ```java
 @Action(";doSomethingBefore(); -> finish();")
