@@ -188,4 +188,5 @@ EAction btnAction(EAction<SignUpActivity> _signUpActivity, EAction<MainActivity>
 ### Specials Initializer
 
 `$`: Typically is used for actions that requires have the parameter name as a self-parameter, to avoid using the same name of fields that can be used later in the Action Method.
+
 `_`: Is used in the beginning to avoid the action to be listed in the sequence.
