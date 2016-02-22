@@ -11,7 +11,27 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
 }
 ```
 
-### EAction object
+### EAction Object
+
+This is `EAction` class:
+
+```java
+public abstract class EAction<T> {
+    public boolean runOnUiThread;
+
+    public T action;
+    public Controller<T> controller;
+
+    public EAction<?> next;
+
+    public abstract void run();
+
+    public void run(EAction eAction) {
+        next = eAction;
+        this.run();
+    }
+}
+```
 
 EAction object has a set of fields that simplify the control of the overall action.
 
@@ -98,3 +118,82 @@ void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
 ```
 
 ### Controller<Model> Object
+
+This is `Controller` base class:
+
+```java
+public class Controller<A> {
+    public boolean breakFlow;
+
+    public void before() {
+
+    };
+
+    public void before(A action) {
+
+    };
+
+
+    public void before(EAction<A> eAction) {
+
+    };
+
+    public void after() {
+
+    };
+
+    public void after(A action) {
+
+    };
+
+
+    public void after(EAction<A> eAction) {
+
+    };
+}
+
+```
+
+
+### Result of the Action
+
+The result of the Action can be used to control the start of the action itself. If the action function returns a boolean, returning `false` will stop cancel the execution of the Action:
+
+```java
+@Action
+boolean btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
+    if (isReady) return true;
+
+   return false;
+}
+```
+
+If `EAction` is returned, it will be used to start the Action execution:
+
+
+```java
+@Action
+boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
+    signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
+
+    if (isRegistered) return mainActivity;
+    return signUpActivity;
+}
+```
+
+### Action Parameters
+
+All the structures explained in [About Flow Control](About Flow Control) are totally applicable to the Enhanced Actions.
+
+```java
+@Model
+User currentUser;
+
+@Action({"finish();", "user=currentUser -> finish();"})
+boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
+    signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
+
+    if (isRegistered) return mainActivity;
+    return signUpActivity;
+}
+```
