@@ -24,6 +24,8 @@ public abstract class EAction<T> {
 
     public T action;
 
+    private boolean halted;
+
     public abstract void run();
 
     public EAction runOnUiThread() {
@@ -42,6 +44,15 @@ public abstract class EAction<T> {
     public EAction next(EAction next) {
         this.next = next;
         return this;
+    }
+
+    public EAction stop() {
+        this.next = null;
+        return this;
+    }
+
+    public void halt() {
+        this.halted = true;
     }
 }
 ```
