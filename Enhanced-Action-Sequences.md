@@ -121,7 +121,17 @@ void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
 
 Any variable at which the original Action has accessed can be injected directly into the Action Method.
 
->In this example, `parent` variable an `model` are injecting when clicking over a list view item. See [Action Types: On Item Clicked](Action Types#on_item_clicked)
+>In this example, `parent` variable an `model` are injecting when clicking over a list view item. See [Action Types: On Item Clicked](Action Types#itemclicked)
+
+```java
+@Action
+void listViewItemClicked(
+    EAction<DetailActivity_.IntentBuilder_> activity, 
+    ListView parent, User model
+) {
+    activity.action.user(model);
+}
+```
 
 ### Controller<Model> Object
 
