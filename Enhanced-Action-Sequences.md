@@ -20,6 +20,7 @@ public abstract class EAction<T> {
     private boolean runOnUiThread;
     private Runnable before;
     private Runnable after;
+    private Runnable failed;
     private EAction<?> next;
 
     public T action;
@@ -39,6 +40,10 @@ public abstract class EAction<T> {
 
     public EAction after(Runnable method) {
         this.after = method;
+    }
+
+    public EAction failed(Runnable method) {
+        this.failed = method;
     }
 
     public EAction next(EAction next) {
