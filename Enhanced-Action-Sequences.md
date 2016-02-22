@@ -117,6 +117,12 @@ void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
 }
 ```
 
+### Injecting Needed Parameters
+
+Any variable at which the original Action has accessed can be injected directly into the Action Method.
+
+>In this example, `parent` variable an `model` are injecting when clicking over a list view item. See [Action Types: On Item Clicked](Action Types#on_item_clicked)
+
 ### Controller<Model> Object
 
 This is `Controller` base class:
