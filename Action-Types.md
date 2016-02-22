@@ -52,7 +52,7 @@ In this action you have access to the variable `view` that represents the View t
 + "_longpressed"
 
 
-**On Item Clicked**
+<a name="on_item_clicked">**On Item Clicked**</a>
 
 To indicate that an action will be initiate when an item of an AdapterView (Ex. ListView, GridView, Spinner) is Clicked in the user interface, you should end your field name with "ItemClicked"
 
