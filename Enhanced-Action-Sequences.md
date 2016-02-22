@@ -173,7 +173,7 @@ If `EAction` is returned, it will be used to start the Action execution:
 
 ```java
 @Action
-boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
+EAction btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
     signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
 
     if (isRegistered) return mainActivity;
