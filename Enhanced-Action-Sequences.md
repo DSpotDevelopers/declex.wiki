@@ -154,6 +154,7 @@ public class Controller<A> {
 
 ```
 
+Any of the methods can be override depending of what parameter is needed in the code. All "before" methods are executed before executing the Action, all "after" methods, after the execution. Setting `breakFlow=true` in any method will halt completely the execution of the action.
 
 ### Result of the Action
 
