@@ -20,8 +20,9 @@ public abstract class EAction<T> {
     public boolean runOnUiThread;
 
     public T action;
-    public Controller<T> controller;
 
+    public Runnable before;
+    public Runnable after;
     public EAction<?> next;
 
     public abstract void run();
@@ -29,6 +30,14 @@ public abstract class EAction<T> {
     public void run(EAction eAction) {
         next = eAction;
         this.run();
+    }
+
+    public void before(Runnable method) {
+        this.before = method;
+    }
+
+    public void after(Runnable method) {
+        this.after = method;
     }
 }
 ```
@@ -40,23 +49,6 @@ EAction object has a set of fields that simplify the control of the overall acti
 @Action
 void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
     toast.action.setMessage("Hello World!");
-}
-```
-***
-`controller`: Represents the controller object that can be used to dynamically change the action behavior
-```java
-@Action
-void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
-    toast.controller = new Controller<Toast>() {
-        @Override
-        public void before(Toast toast) {
-            if (isSuccessful) {
-                toast.setText("Action OK");
-            } else {
-                toast.setText("Action ERROR");
-            }
-        }
-    };
 }
 ```
 ***
@@ -149,45 +141,6 @@ boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> 
     return signUpActivity;
 }
 ```
-
-### Controller<Model> Object
-
-This is `Controller` base class:
-
-```java
-public class Controller<A> {
-    public boolean breakFlow;
-
-    public void before() {
-
-    };
-
-    public void before(A action) {
-
-    };
-
-
-    public void before(EAction<A> eAction) {
-
-    };
-
-    public void after() {
-
-    };
-
-    public void after(A action) {
-
-    };
-
-
-    public void after(EAction<A> eAction) {
-
-    };
-}
-
-```
-
-Any of the methods can be override depending of what parameter is needed in the code. All "before" methods are executed before executing the Action, all "after" methods, after the execution. Setting `breakFlow=true` in any method will halt completely the execution of the action.
 
 ### Result of the Action
 
