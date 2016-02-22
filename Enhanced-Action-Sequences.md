@@ -17,27 +17,31 @@ This is `EAction` class:
 
 ```java
 public abstract class EAction<T> {
-    public boolean runOnUiThread;
+    private boolean runOnUiThread;
+    private Runnable before;
+    private Runnable after;
+    private EAction<?> next;
 
     public T action;
 
-    public Runnable before;
-    public Runnable after;
-    public EAction<?> next;
-
     public abstract void run();
 
-    public void run(EAction eAction) {
-        next = eAction;
-        this.run();
+    public EAction runOnUiThread() {
+        this.runOnUiThread = true;
+        return this;
     }
 
-    public void before(Runnable method) {
+    public EAction before(Runnable method) {
         this.before = method;
     }
 
-    public void after(Runnable method) {
+    public EAction after(Runnable method) {
         this.after = method;
+    }
+
+    public EAction next(EAction next) {
+        this.next = next;
+        return this;
     }
 }
 ```
@@ -70,12 +74,11 @@ void btnAction(final EAction<Toast> toast, EAction<MainActivity> activity) {
 }
 ```
 ***
-`runOnUiThread`: If set to true, the action will be executed on the Ui Thread.
+`runOnUiThread`: If invoked, the action will be executed on the Ui Thread.
 ```java
 @Action
 void btnAction(EAction<PutModel> $model, final EAction<Toast> toast) {
-    toast.runOnUiThread = true;
-    toast.before(new Runnable() {
+    toast.runOnUiThread().before(new Runnable() {
         @Override
         public void run() {
             if (model.isSaved()) {
@@ -84,7 +87,7 @@ void btnAction(EAction<PutModel> $model, final EAction<Toast> toast) {
                 toast.action.setText("Model couldn't be saved");
             }
         }
-    };
+    });
 }
 ```
 ***
@@ -95,8 +98,7 @@ void btnAction(EAction<PutModel> $model, final EAction<Toast> toast) {
     toast.action.setText("Saving object");
     toast.run();   
 >
-    toast.runOnUiThread = true;
-    toast.before(new Runnable() {
+    toast.runOnUiThread().before(new Runnable() {
         @Override
         public void run() {
             if (model.isSaved()) {
@@ -105,7 +107,7 @@ void btnAction(EAction<PutModel> $model, final EAction<Toast> toast) {
                 toast.aciton.setText("Model couldn't be saved");
             }
         }
-    };
+    });
 }
 ```
 
