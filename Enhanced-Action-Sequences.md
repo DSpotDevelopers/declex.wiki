@@ -55,10 +55,10 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
 `next`: Represents the next `EAction1 that's going to be executed. Setting this parameter can change the flow of the Sequence. You can also set to null if you want to avoid executing more actions
 ```java
 @Action
-void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
-    toast.controller = new Controller<Toast>() {
+void btnAction(final EAction<Toast> toast, EAction<MainActivity> activity) {
+    toast.before(new Runnable() {
         @Override
-        public void before(EAction<Toast> toast) {
+        public void run() {
             if (isSuccessful) {
                 toast.action.setText("Action OK");
             } else {
@@ -73,15 +73,15 @@ void btnAction(EAction<Toast> toast, EAction<MainActivity> activity) {
 `runOnUiThread`: If set to true, the action will be executed on the Ui Thread.
 ```java
 @Action
-void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
+void btnAction(EAction<PutModel> $model, final EAction<Toast> toast) {
     toast.runOnUiThread = true;
-    toast.controller = new Controller<Toast>() {
+    toast.before(new Runnable() {
         @Override
-        public void before(Toast toast) {
+        public void run() {
             if (model.isSaved()) {
-                toast.setText("Model has been saved");
+                toast.action.setText("Model has been saved");
             } else {
-                toast.setText("Model couldn't be saved");
+                toast.action.setText("Model couldn't be saved");
             }
         }
     };
@@ -91,18 +91,18 @@ void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
 `run(), run(EAction)`: This methods run the action itself, if an `EAction` is passed like parameter, then this will set the `next` parameter for the next action to execute.
 ```java
 @Action
-void btnAction(EAction<PutModel> $model, EAction<Toast> toast) {
+void btnAction(EAction<PutModel> $model, final EAction<Toast> toast) {
     toast.action.setText("Saving object");
     toast.run();   
 >
     toast.runOnUiThread = true;
-    toast.controller = new Controller<Toast>() {
+    toast.before(new Runnable() {
         @Override
-        public void before(Toast toast) {
+        public void run() {
             if (model.isSaved()) {
-                toast.setText("Model has been saved");
+                toast.action.setText("Model has been saved");
             } else {
-                toast.setText("Model couldn't be saved");
+                toast.aciton.setText("Model couldn't be saved");
             }
         }
     };
