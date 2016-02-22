@@ -36,14 +36,17 @@ public abstract class EAction<T> {
 
     public EAction before(Runnable method) {
         this.before = method;
+        return this;
     }
 
     public EAction after(Runnable method) {
         this.after = method;
+        return this;
     }
 
     public EAction failed(Runnable method) {
         this.failed = method;
+        return this;
     }
 
     public EAction next(EAction next) {
