@@ -133,6 +133,23 @@ void listViewItemClicked(
 }
 ```
 
+### Action Parameters
+
+All the structures explained in [About Flow Control](About Flow Control) are totally applicable to the Enhanced Actions.
+
+```java
+@Model
+User currentUser;
+
+@Action({"finish();", "user=currentUser -> finish();"})
+boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
+    signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
+
+    if (isRegistered) return mainActivity;
+    return signUpActivity;
+}
+```
+
 ### Controller<Model> Object
 
 This is `Controller` base class:
@@ -191,23 +208,6 @@ If `EAction` is returned, it will be used to start the Action execution:
 ```java
 @Action
 EAction btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
-    signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
-
-    if (isRegistered) return mainActivity;
-    return signUpActivity;
-}
-```
-
-### Action Parameters
-
-All the structures explained in [About Flow Control](About Flow Control) are totally applicable to the Enhanced Actions.
-
-```java
-@Model
-User currentUser;
-
-@Action({"finish();", "user=currentUser -> finish();"})
-boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
     signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
 
     if (isRegistered) return mainActivity;
