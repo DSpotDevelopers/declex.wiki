@@ -78,7 +78,7 @@ void btnAction(final EAction<Toast> toast, EAction<MainActivity> activity) {
                 toast.action.setText("Action OK");
             } else {
                 toast.action.setText("Action ERROR");
-                toast.next = null; //This will avoid to start the MainActivity
+                toast.halt();
             }
         }
     };
@@ -147,9 +147,7 @@ All the structures explained in [About Flow Control](About Flow Control) are tot
 User currentUser;
 
 @Action({"finish();", "user=currentUser -> finish();"})
-boolean btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
-    signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
-
+boolean btnAction(EAction<SignUpActivity> _signUpActivity, EAction<MainActivity> mainActivity) {
     if (isRegistered) return mainActivity;
     return signUpActivity;
 }
@@ -173,10 +171,13 @@ If `EAction` is returned, it will be used to start the Action execution:
 
 ```java
 @Action
-EAction btnAction(EAction<SignUpActivity> signUpActivity, EAction<MainActivity> mainActivity) {
-    signUpActivity.next = null;  //This will avoid executing mainActivity if signUpActivity goes back.
-
+EAction btnAction(EAction<SignUpActivity> _signUpActivity, EAction<MainActivity> mainActivity) {
     if (isRegistered) return mainActivity;
-    return signUpActivity;
+    return _signUpActivity;
 }
 ```
+
+### Specials Initializer
+
+`$`: Typically is used for actions that requires have the parameter name as a self-parameter, to avoid using the same name of fields that can be used later in the Action Method.
+`_`: Is used in the beginning to avoid the action to be listed in the sequence.
