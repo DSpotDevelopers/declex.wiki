@@ -11,8 +11,7 @@ This is our User Model:
 @UseModel
 @EBean
 public class User extends Model {
-    @Event("message: String") FriendsDownloaded event1;
-    @Event UpdateFriends event2;
+    @Event UpdateFriends event;
 
     int remote_id;  //ID of the user in the server
 
@@ -60,6 +59,7 @@ public class EnhancedActivity extends Activity {
        UpdateButtonClicked_.post();
     }
 
+    @Event
     void onFriendsDownloaded(String message) {
         Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
     }
