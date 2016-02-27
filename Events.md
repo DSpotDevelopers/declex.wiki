@@ -1,15 +1,33 @@
-Events are generated using the @Event annotation
+Events are generated using the @Event annotation, you can generated automatically declaring a field with the class name:
 
 ```java
 @Event SomethingHappened event;
 ```
 
+Or you can create it automatically in the method that will catch the event. See [Catching events](#catching-events):
+
+```java
+@Event
+void onSomethingHappened() {
+
+}
+```
+
 This will create the SomethingHappened event class inside the enclosing class package. 
 
-For adding fields to the generated event, a string should be supply to the annotation, indicating the field name and field class, ex: fieldName: String
+For adding fields to the generated event, a string should be supplied to the annotation, indicating the field name and field class, ex: fieldName: String
 ```java
 @Event("fieldName: String") SomethingHappened event;
 ``` 
+
+In the case of declaring the event in the catching method, you can simply pass the field name and field class as parameters:
+
+```java
+@Event
+void onSomethingHappened(String fieldName) {
+
+}
+```
 
 Manually events can be also created:
 
