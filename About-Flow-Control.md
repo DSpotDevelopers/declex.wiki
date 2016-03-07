@@ -43,6 +43,19 @@ MainActivity btnAction;
 
 In the conditional can be any valid boolean expression.
 
+### Enumerating Actions
+
+Actions can be enumerated, to executed several actions on the same object. For it, it is enough to add a number at the end of the action.
+
+```java
+@Action("Opening the Main Activity")
+Toast btnAction1;
+
+@Action("startEnabled? -> finish();")
+MainActivity btnAction2;
+```
+
+
 **See also**
 
 * [Action Types](Action Types)
