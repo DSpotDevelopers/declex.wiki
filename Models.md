@@ -55,16 +55,6 @@ boolean lazy() default false;
 ```
 ***
 
-> <a name="useModel"></a>The load will be done using only the specified Model Annotation. Valid values are @UseModel, @LocalDBModel, @ServerModel
-```java
-Class<?> useModel() default Model.class;
-```
-When injecting the model, if "useModel" is not set, then the Model will be inferred in the following order:
->
-1. @LocalDBModel
-2. @ServerModel
-3. @UseModel
-
 ### **Methods after Loading and Putting a Model** ###
 
 Inside a model, two methods named "afterLoad" and "afterPut" can be used to execute local code in the method after the Injection or Storing process. 
