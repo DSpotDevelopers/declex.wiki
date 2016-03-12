@@ -10,7 +10,7 @@ Let's declare our user model:
 ```java
 @ServerModel(
     baseUrl="http://app.user-friends.com",
-    get={"/user/%s; query", "/friends/%s; query"}
+    get={"/user/{query}", "/friends/{query}"}
     post="/user"
 )
 @UseModel
@@ -44,7 +44,7 @@ public class SaveUserActivity extends Activity {
 }
 ```
 
-See that we add also the annotation @UseModel, with this we indicate what action to use to inject the Model, since our class can be inferred in blank `@UseModel`, or from the server `@ServerModel.class`. 
+See that we add also the annotation @UseModel, with this we indicate what action to use to inject the Model, since our class can be inferred in blank `@UseModel`, or from the server `@ServerModel`. 
 
 Let's say that we have an activity that shows the information of an user, when we open the activity we pass to it an extra argument, the user_id, so we can load the user information from the server easily:
 
@@ -55,7 +55,7 @@ public class UserProfileActivity extends Activity {
     int user_id;
 
     //OrderBy will select the API url at index 0 ("/user/%s; query")
-    @Model(async=true, query="%s; user_id", orderBy="0") 
+    @Model(async=true, query="{user_id}", orderBy="0") 
     User_ user;
 }
 ```
@@ -69,7 +69,7 @@ public class UserProfileActivity extends Activity {
     int user_id;
 
     //OrderBy will select the API url at index 1 ("/friends/%s; query")
-    @Model(async=true, query="%s; user_id", orderBy="1") 
+    @Model(async=true, query="{user_id}", orderBy="1") 
     List<User_> friends;
 }
 ```
