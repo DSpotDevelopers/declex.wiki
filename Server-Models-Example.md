@@ -54,7 +54,7 @@ public class UserProfileActivity extends Activity {
     @Extra
     int user_id;
 
-    //OrderBy will select the API url at index 0 ("/user/%s; query")
+    //OrderBy will select the API url at index 0 ("/user/{query}")
     @Model(async=true, query="{user_id}", orderBy="0") 
     User_ user;
 }
@@ -68,7 +68,7 @@ public class UserProfileActivity extends Activity {
     @Extra
     int user_id;
 
-    //OrderBy will select the API url at index 1 ("/friends/%s; query")
+    //OrderBy will select the API url at index 1 ("/friends/{query}")
     @Model(async=true, query="{user_id}", orderBy="1") 
     List<User_> friends;
 }
