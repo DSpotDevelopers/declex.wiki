@@ -1,6 +1,6 @@
 ### Action Parameters
 
-Action parameters are passed directly in a string. When an action accept more than one parameter, this can be provided in the same string separating each parameter by "$" or by "->".
+Action parameters are passed directly in a string. When an action accepts more than one parameter, this can be provided in the same string separating each parameter by "->", or starting next parameter with "$".
 
 >This code reloads `users` field with a new `orderBy` and `query` parameter. See [Models](#models).
 
