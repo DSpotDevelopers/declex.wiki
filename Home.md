@@ -13,7 +13,7 @@ But instead of words, let's see this in an example... Most of us have implemente
 public class LoginActivity extends Activity {
 
     @Action
-    S2<FacebookSDKLoginEvent, MainActivity> btnFacebookLogin;
+    S2<FacebookLogin, MainActivity> btnFacebookLogin;
 
 }
 ```
