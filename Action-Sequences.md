@@ -28,6 +28,26 @@ You can also execute java code before or after the sequence is started, or make 
 S2<Toast, Toast> onShowToast;
 ```
 
+### Running in UI Thread
+
+Frequently, a network operation should be done in Background, but when showing the result of this operation, for instance in a Toast, this should be done in the UI Tread, for it is enough to precede the action parameter with `ui:`.
+
+### Sub-Sequences
+
+Action sequences can be declared in another action sequence to any deep:
+
+
+```java
+@Model(async = true)
+Data data;
+
+@Action({"data", "!data.exists()?? -> (ui: Error in Data, finish(); )", finish();})
+S3<PutModel, S2<Toast, ErrorActivity> MainActivity> sequence;
+
+```
+
+
+
 ### Firing Sequences
 
 Sequences can also be fired with the `fire()` method.
