@@ -24,7 +24,7 @@ public class EnhancedActivity extends Activity {
 
     @AfterInject
     void setUser() {
-        if (user.getId() == -1) { //This means the model was not found in the Local DB. Generate it inline
+        if (!user.exists()) { //This means the model was not found in the Local DB. Generate it inline
             user.setName("Alice");
             user.setEmail("alice@example.com");
             user.setAge(22);
@@ -83,7 +83,7 @@ And of course, you can use the formatted sintax for the query to access to any f
 ```java
 @EActivity(R.layout.activity_main)
 public class ImageActivity extends Activity {
-    @Model(query="SELECT * FROM users WHERE age BETWEEN %s AND %s ORDER BY age; getMinAge(); getMaxAge()");
+    @Model(query="SELECT * FROM users WHERE age BETWEEN {getMinAge()} AND {getMaxAge()} ORDER BY age");
     List<User_> users;
 
     public int getMinAge() {
