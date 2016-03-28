@@ -29,7 +29,7 @@ UploadData uploadData;
     "ui: ;savingDialog.dismiss() -> uploadData.isSuccessful()?? -> Data uploaded successfully"
     "An error occurred while uploading the data"
 })
-S3<ProgressDialog, PutModel, Toast, Toast> btnUpload;
+S4<ProgressDialog, PutModel, Toast, Toast> btnUpload;
 ```
 
 See that by default, putting a model will be executed asynchronously in a background Thread, because of it, before showing the Toast we change to the UI Thread starting the declaration with "ui" because a Toast can be shown only in the UI Thread, if not an exception will be thrown.
