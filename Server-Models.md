@@ -63,13 +63,24 @@ Class<?> modelClass() default Object.class;
 ``` 
 ***  
 
+### Debuggin the request result
+
+To debug or get more information of the specific request made to the server, it can be declared a static method that takes as a parameter the Response object from the server
+
+```java
+static void getResponse(Response response) {
+   //Do something with the response
+}
+```
+
+
 ### Method executed when the model is successfully downloaded
 
 When a field is injected successfully from a Server Model (it means that the information was downloaded from the Server Successfully), a method named "serverModelLoaded" is triggered. This method is totally optional.
 
 ```java
 void serverModelLoaded(String query, String orderBy) {
-
+    //Do something with the data
 }
 ```
 
