@@ -29,11 +29,11 @@ To populate an AdapterView (ListView, GridView, Spinner, Gallery) or a RecyclerV
 List<User> users;
 ```
 
-```java
+```xml
 <android.support.v7.widget.RecyclerView
         android:id="@+id/users"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         tools:listitem="@layout/item_users" >
 ```
 
@@ -41,6 +41,32 @@ Each of the views in the provided layout (R.layout.item_users in the example) sh
 
 * The ID should start with the class name in lowercase plus the symbol "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()` for each user in the list.
 * The ID should start with the class name in lowercase and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()` for each user in the list.
+
+*Populating List of Strings
+
+A special case, is when you want to Populate a list with only Strings, let's say a grid view with images, and a List of all the URL is available, in this case, your layout for the items should have one element with the id `text`. Example of a Grid View with images:
+
+```java
+@Populator
+List<String> images;
+```
+
+```xml
+<GridView
+        android:id="@+id/images"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:listitem="@layout/image_item" >
+```
+
+>image_item.xml
+```xml
+<ImageView
+        android:id="@+id/text"
+        android:layout_width="72dp"
+        android:layout_height="72dp">
+```
+
 
 ### Populating different views
 
@@ -93,8 +119,11 @@ See also [Events and Actions in Model Injection](Events and Actions in Model Inj
 
 ### Populating properties
 
-As a quick access to populate other properties of a view, you can specify the method name in the id followed by "$" and then the field to use.
+Frequently, a simple view need to be populated with more than one parameter of a Model, let's say the Text should be populated and the Text Color should be configured, in this case, you can declare a `void` method that takes as parameter a `View` class in the Model:
 
-For instance, if we want set the background color of a view depending of the age of an user, we can declare a method inside the user model that returns an int (the color), let's say this method is named "getBackground", then we can populate the background of a button simply assigning the Id for it `setBackgroundColor$user_getBackground`. This can be used with any method of the view, you should take care of returning the data that the specific method requires. 
-
-To assign a set of fields to more than one property of the same object, you can list all them in the Id following the same rule, for instance if we want to assign a text also to the same button, we can create a method for it in the model, let's say "getButtonText", and call it simply listing the method in the Id: `setBackgroundColor$user_getBackground$setText$user_getButtonText`.
+```java
+void setTextAndColor(TextView view) {
+    view.setText(text);
+    view.setTextColor(textColor);
+}
+```
