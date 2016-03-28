@@ -41,7 +41,7 @@ Action sequences can be declared in another action sequence to any deep:
 @Model(async = true)
 Data data;
 
-@Action({"data", "!data.exists()?? -> (ui: Error in Data, finish(); )", finish();})
+@Action({"data", "!data.exists()?? -> (ui: Error in Data, finish(); )", "finish();"})
 S3<PutModel, S2<Toast, ErrorActivity> MainActivity> sequence;
 
 ```
