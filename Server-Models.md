@@ -63,6 +63,12 @@ Class<?> modelClass() default Object.class;
 ``` 
 ***  
 
+> Specify a default query for all the injected models, when not query is provided
+```java
+String defaultQuery() default "";
+```
+***
+
 ### Debuggin the request result
 
 To debug or get more information of the specific request made to the server, it can be declared a static method that takes as a parameter the Response object from the server
