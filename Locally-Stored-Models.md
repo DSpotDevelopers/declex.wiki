@@ -32,6 +32,12 @@ String orderBy() default "";
 ```
 ***
 
+> Specify a default query for all the injected models, when not query is provided
+```java
+String defaultQuery() default "";
+```
+***
+
 As an ActiveAndroid Model, you should register the Enhanced class in the Android Manifest file.
 
 ```xml
