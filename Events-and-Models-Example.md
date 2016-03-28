@@ -6,7 +6,7 @@ This is our User Model:
 @LocalDBModel
 @ServerModel(
     baseUrl="http://app.user-friends.com",
-    get="/friends/%s; query"
+    get="/friends/{query}"
 )
 @UseModel
 @EBean
@@ -49,7 +49,8 @@ public class EnhancedActivity extends Activity {
     @UpdateOnEvent(UpdateFriends.class)
     List<User_> friends;
 
-    @Model(query="%s; currentUser.getRemoteId()", async=true, useModel=ServerModel.class)
+    @Model(query="{currentUser.getRemoteId()}", async=true)
+    @ServerModel
     @LoadOnEvent(UpdateButtonClicked.class)
     @PutOnEvent(FriendsDownloaded.class)
     List<User_> serverFriends;
