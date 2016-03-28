@@ -11,8 +11,6 @@ This is our User Model:
 @UseModel
 @EBean
 public class User extends Model {
-    @Event UpdateFriends event;
-
     int remote_id;  //ID of the user in the server
 
     String name;
@@ -40,8 +38,6 @@ And the code for our activity:
 @UseEventBus
 @EActivity(R.layout.activity_main)
 public class EnhancedActivity extends Activity {
-    @Event UpdateButtonClicked event;
-
     @Model(query="current=1")
     User_ currentUser;
 
@@ -77,4 +73,4 @@ When the list is successfully downloaded then "serverModelLoaded" method is trig
 
 Finally after the users are successfully saved locally the method "afterPut" will be triggered, sending a new event named UpdateFriends that will cause the list "friends" to be reloaded from the DB because the field it is annotated with [@UpdateOnEvent](Events-and-Actions-in-Model-Injection#updateonevent).
 
-Note that it's not necessary to pass `useModel=LocalDBModel` to "friends" injection process, because the LocalDBModel annotation has precedence over the ServerDBModel annotation.
+Note that it's not necessary to declarar `@LocalDBModel` to "friends" injection process, because the@ LocalDBModel annotation has precedence over the @ServerDBModel annotation in injection.
