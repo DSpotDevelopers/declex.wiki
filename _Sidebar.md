@@ -12,6 +12,8 @@
 * Views Populations and Data Recollection
   + [Populating Views](Populating Views)
   + [Recollecting Data](Recollecting Data)
+  + Examples
+    - [Populator and Recollector Example](Populator and Recollector Example)
 * [Actions](Actions)
   + [About Flow Control](About Flow Control)
   + [Action Types](Action Types)
