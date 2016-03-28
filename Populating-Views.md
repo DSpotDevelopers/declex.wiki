@@ -13,19 +13,28 @@ This will use the methods and fields from the model to populate the data in the 
 
 To access to the model fields that are Models, it can be done following the same rules... let's say that the User model has a field named "partner" that it's also an User, and you want to populate a view with the "partner" name, then you assign the id in the layout to the view to be populated as `user_partner_name`.
 
-DecleX supports populating by default this views:
+DecleX supports populating by default these views:
   1. TextView and any of its subclasses (Ex. EditText). TextViews are populated using the method `setText(String)`, the field that is going to be used is automatically cast to a String if it is required.
   2. ImageView and any of its subclasses. ImageViews are populated using <a href="http://square.github.io/picasso/" target="_blank">Picasso library</a>. You can pass as parameter an URL (it'll be downloaded in background by Picasso), a File object, a resource id (ex. R.drawable.image) or a file path.
-  3. AdapterView and any of its subclasses (Ex. ListView, GridView, Spinner), See [Populating AdapterViews](#populating-adapterviews)
+  3. AdapterView and any of its subclasses (Ex. ListView, GridView, Spinner, Gallery), See [Populating AdapterViews and RecyclerViews](#populating-adapterviews)
+  4. RecyclerView and any of its subclases, See [Poppulating AdapterViews and RecyclerViews](#populating-adapterviews)
 
-### Populating AdapterViews
+### Populating AdapterViews and RecyclerView
 
-To populate an adapter view you should assign an arbitrary ID to your AdapterView, then a field with the same name it is declared in your Enhanced Component (Ex. Activity or Fragment). You should provide to the @Populator a parameter indicating what layout to use for the elements of the AdapterViews. 
+To populate an AdapterView (ListView, GridView, Spinner, Gallery) or a RecyclerView you should assign an arbitrary ID to it, then a field with the same name it is declared in your Enhanced Component (Ex. Activity or Fragment). You should provide in the layout the layout to use for the items in the `tools:listitem` attribute. 
 
 ```java
 @Model
-@Populator(R.layout.item_users)
+@Populator
 List<User> users;
+```
+
+```java
+<android.support.v7.widget.RecyclerView
+        android:id="@+id/users"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:listitem="@layout/item_users" >
 ```
 
 Each of the views in the provided layout (R.layout.item_users in the example) should use one of the following rules:
