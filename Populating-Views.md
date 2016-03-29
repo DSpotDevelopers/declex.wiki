@@ -42,6 +42,17 @@ Each of the views in the provided layout (R.layout.item_users in the example) sh
 * The ID should start with the class name in lowercase plus the symbol "_" plus the field or method name. Ex: `user_name` to populate with `user.getName()` for each user in the list.
 * The ID should start with the class name in lowercase and then the field or method name starting with a capital letter. Ex: `userName` to populate with `user.getName()` for each user in the list.
 
+In the case of populating a RecyclerView, it should be initialized with the LayoutManager:
+
+```java
+    @AfterViews
+    void initRecyclerView(RecyclerView users) {
+        LinearLayoutManager layoutManager = new LinearLayoutManager(context);
+        layoutManager.setOrientation(LinearLayoutManager.VERTICAL);
+        users.setLayoutManager(layoutManager);
+    }
+```
+
 **Populating List of Strings**
 
 A special case, is when you want to Populate a list with only Strings, let's say a grid view with images, and a List of all the URL is available, in this case, your layout for the items should have one element with the id `text`. Example of a Grid View with images:
