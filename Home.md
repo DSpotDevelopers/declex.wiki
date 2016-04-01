@@ -1,6 +1,6 @@
 # **DecleX Introduction** #
 
-DecleX is a library that aims to get closer to the idea of a fully Declarative Language for Android Development. It is totally based on <a href="https://github.com/excilys/androidannotations/wiki" target="_blank">AndroidAnnotations</a>; in a similar fashion, we want to facilitate the writing and the maintenance of Android applications to the highest level which has not been achieved up to now.
+DecleX is a framework that aims to get closer to the idea of a fully Declarative Language for Android Development. It is totally based on <a href="https://github.com/excilys/androidannotations/wiki" target="_blank">AndroidAnnotations</a>; in a similar fashion, we want to facilitate the writing and the maintenance of Android applications to the highest level which has not been achieved up to now.
 
 But that's not all! In the last years, we programmers have struggled with new APIs, and most of them become obsolete in a very short period of time so we have to keep learning those APIs again and again. Additionally, they are difficult to understand and frequently we make mistakes by copying from a previous implementation or spending hours in what should be something as easy as a declaration... and that's what DecleX helps to do... reducing lines of codes to just declaring what we want.
 
