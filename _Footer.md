@@ -1,1 +1,1 @@
-Sponsored by <a href="https://github.com/excilys/androidannotations/wiki" target="_blank">DSpot Sp. z o.o</a>. Contact us at info@dspot.com.pl
+Sponsored by <a href="http://www.dspot.com.pl" target="_blank">DSpot Sp. z o.o</a>. Contact us at info@dspot.com.pl
