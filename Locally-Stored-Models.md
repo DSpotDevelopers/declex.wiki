@@ -49,6 +49,13 @@ public class MyApplication extends Application {
 }
 ```
 
+Remember to point to this object in the Manifest
+
+```xml
+<application
+        android:name=".MyApplication_">
+```
+
 **Example**
 
 * [Locally Stored Models Example](Locally Stored Models Example)
