@@ -16,7 +16,7 @@ To access to the model fields that are Models, it can be done following the same
 DecleX supports recollecting by default from the following views:
   1. TextView and any of its subclasses (Ex. EditText). TextViews are recollected using the method `getText()`, the value is automatically cast to the field type in the case of recollecting a primitive value.
 
-### Recollecting custom or specific views
+### Recollecting customization for specific views
 
 If you want to recollect from a different view, then you should declare a method named "readField" in your Enhanced Component.
 
