@@ -38,14 +38,6 @@ String defaultQuery() default "";
 ```
 ***
 
-As an ActiveAndroid Model, you should register the Enhanced class in the Android Manifest file.
-
-```xml
-<meta-data
-        android:name="AA_MODELS"
-        android:value="com.example.model.MyModel_"/>
-```
-
 ## Configuring the Application to use ActiveAndroid:
 
 To configure your application to use ActiveAndroid ORM and @LocalDBModel, it is enough to add to the Application class the annotation @UseLocalDB
