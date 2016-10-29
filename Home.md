@@ -12,8 +12,11 @@ But instead of words, let's see this in an example... Most of us have implemente
 @EActivity(R.layout.activity_login)
 public class LoginActivity extends Activity {
 
-    @Action
-    S2<FacebookLogin, MainActivity> btnFacebookLogin;
+    @Click
+    void btnFacebookLogin() {
+        $FracebookLogin();
+        $MainActivity();
+    }
 
 }
 ```
