@@ -14,13 +14,14 @@
   + [Recollecting Data](Recollecting Data)
   + Examples
     - [Populator and Recollector Example](Populator and Recollector Example)
-* [Actions](Actions)
+* Others
+ + [List of Annotations](List of Annotations)
+ + [Formatted Syntax](Formatted Syntax)
+
+* [Actions (Obsolete) Declex <= v0.8](Actions)
   + [About Flow Control](About Flow Control)
   + [Action Types](Action Types)
   + [Available Actions](Available Actions)
   + [Action Sequences](Action Sequences)
   + Examples
     - [Action Sequences](Action Sequences Example)
-* Others
- + [List of Annotations](List of Annotations)
- + [Formatted Syntax](Formatted Syntax)
