@@ -19,7 +19,7 @@
  + [Formatted Syntax](Formatted Syntax)
 
 <br><br>
-* [Actions (Obsolete) Declex <= v0.8](Actions)
+* [Actions (Obsolete)](Actions (Obsolete))
   + [About Flow Control](About Flow Control)
   + [Action Types](Action Types)
   + [Available Actions](Available Actions)
