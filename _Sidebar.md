@@ -18,6 +18,7 @@
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
 
+<br><br>
 * [Actions (Obsolete) Declex <= v0.8](Actions)
   + [About Flow Control](About Flow Control)
   + [Action Types](Action Types)
