@@ -15,6 +15,8 @@
   + Examples
     - [Populator and Recollector Example](Populator and Recollector Example)
 * [Actions](Actions)
+ + [Built-In Actions](Built-In Actions)
+ + [Programming Actions](Programming Actions)
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
