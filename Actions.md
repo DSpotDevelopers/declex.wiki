@@ -170,3 +170,14 @@ void showInformation(String information) {
     $AlertDialog().message("The received information is {information}");
 }
 ```
+
+### Actions Limits
+
+* Actions can be used only in the method body, code blocks, and blocks withing If's statements.
+* If's statements should be declared in blocks, { }, as well as the `else` clause.
+* Anonymous classes are not supported in Action methods, so you should not use listeners or instantiate an anonymous class in the method body.
+
+**See Also:**
+
+[Built-In Actions](Built-In Actions)
+[Programming Actions](Programming Actions)
