@@ -8,7 +8,7 @@ Action language can be used with any method or field annotated with:
 * @AfterInject, @AfterViews (only for fields)
 * @Click, @LongClick, @Touch, @ItemClick, @ItemLongClick, @ItemSelect, @CheckedChange, @FocusChange, @EditorAction
 
-To access easily to the actions, it is recommended to include the Action model:
+To access easily to the actions, it is recommended to include the Action model statically:
 
 ```java
 import static com.dspot.declex.Action.*;
