@@ -14,7 +14,7 @@ public class LoginActivity extends Activity {
 
     @Click
     void btnFacebookLogin() {
-        $AlertDialog().message("This will log you in with your Facebook account, do you want to continue")
+        $AlertDialog().message("You will be logged in with Facebook")
                       .positiveButton("Continue").negativeButton("Cancelled");
 
         if ($AlertDialog.NegativeButtonPressed) {
