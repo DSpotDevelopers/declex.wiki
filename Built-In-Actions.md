@@ -17,14 +17,14 @@ Any event created in DecleX will have its corresponding action. The Action name 
 
 ## Thread Control
 
-* **UIThread**: Run the actions in the Main Thread
-* **Background**: Run the actions in a Background Thread
+* **$UIThread**: Run the actions in the Main Thread
+* **$Background**: Run the actions in a Background Thread
 
 ## Android
 
-* **AlertDialog**: Alert Dialog Wrapper
-* **ProgressDialog**: Progress Dialog Wrapper
-* **Toast**: Toast Wrapper
+* **$AlertDialog**: Alert Dialog Wrapper
+* **$ProgressDialog**: Progress Dialog Wrapper
+* **$Toast**: Toast Wrapper
 
 **See Also:**
 
