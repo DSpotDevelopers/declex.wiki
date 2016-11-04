@@ -43,7 +43,7 @@ Each action should have the following methods:
 
 It is recommended to declare this methods as protected (or without modifier) in order to avoid showing this methods to the user.
 
-## Parameters Special Annotations
+## Parameters Annotations
 
 * `@Field`: Indicates that the parameter should be a field in the class that is using the action. Ex. [Recollect] (https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/RecollectActionHolder.java)
 * `@FormattedExpression`: Marks the parameter as a formatted expression, so the [Formatted Syntax](Formatted Syntax) can be used. Ex. [$Toast](https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/ToastActionHolder.java)
