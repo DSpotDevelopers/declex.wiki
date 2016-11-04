@@ -179,5 +179,5 @@ void showInformation(String information) {
 
 **See Also:**
 
-[Built-In Actions](Built-In Actions)
-[Programming Actions](Programming Actions)
+* [Built-In Actions](Built-In Actions)
+* [Programming Actions](Programming Actions)
