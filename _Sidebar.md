@@ -12,6 +12,7 @@
 * Views Populations and Data Recollection
   + [Populating Views](Populating Views)
   + [Recollecting Data](Recollecting Data)
+  + [Validating](Validating)
   + Examples
     - [Populator and Recollector Example](Populator and Recollector Example)
 * [Actions](Actions)
