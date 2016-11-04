@@ -14,14 +14,21 @@ public class LoginActivity extends Activity {
 
     @Click
     void btnFacebookLogin() {
+        $AlertDialog().message("This will log you in with your Facebook account, do you want to continue")
+                      .positiveButton("Continue").negativeButton("Cancelled");
+        if ($AlertDialog.NegativeButtonPressed) {
+            $Toast("You can use a different view to log in");
+        }
+
         $FracebookLogin();
         $MainActivity();
+        finish();
     }
 
 }
 ```
 
-But what does exactly this code do?... well, in an activity exists a Button with id "btnFacebookLogin", when we click on it, we request to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity. 
+But what does exactly this code do?... well, in an activity exists a Button with id "btnFacebookLogin", when we click on it, an Alert Dialog is displayed to the user to confirm or cancel. If the user cancels, a Toast is shown, if not then it is requested to Facebook SDK to Login the user, and after a successful login, we open a new Activity called MainActivity, and close the current activity.
 
 And there's more, all the data of the logged user is stored in a model automatically (User.class), in order to be uploaded to a custom server, or stored locally in a SQLite DB to display the information quickly in the application (both actions can be handled automatically by DecleX simply providing the Model as in the example). Let's say the MainActivity shows all the information of the logged user, so it'll be as easy as declaring:
 
