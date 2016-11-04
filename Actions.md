@@ -171,7 +171,7 @@ void showInformation(String information) {
 }
 ```
 
-### Actions Limits
+### Actions Limitations
 
 * Actions can be used only in the method body, code blocks, and blocks withing If's statements.
 * If's statements should be declared in blocks, { }, as well as the `else` clause.
