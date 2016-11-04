@@ -121,6 +121,7 @@ Sometimes, is required to executed to actions in parallel, for this, a block of 
 
 >Ex.: Send information in parallel to a server
 
+```java
 @Action
 void sendInfo() {
     $AlertDialog().message("Press continue to send all the information").positiveButton("Continue");
