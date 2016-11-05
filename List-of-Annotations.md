@@ -1,6 +1,4 @@
-###Models
-***
-
+##Models
 * [@UseModel](Models)
 * [@Model] (Models#models-injections)
 * [@LocalDBModel](Locally Stored Models)
@@ -12,9 +10,7 @@
 * [@PutOnAction](Events-and-Actions-in-Model-Injection#putonaction)
 
 <br>
-###Events
-***
-
+##Events
 * [@Event](Events)
 * [@UseEvents](Events)
 * [@UseEventBus](Events#catching-events)
@@ -23,17 +19,13 @@
 * [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
 <br>
-###Views Population and Data Recollection
-***
-
+##Views Population and Data Recollection
 * [@Populator](Populating Views)
 * [@Recollector](Recollecting Data)
 * [@AdaperClass](Populating Views)
 
 <br>
-###Actions
-***
-
+##Actions
 * [@Action](Actions)
 * [@ActionFor](Programming Actions)
 * [@Assignable](Programming Actions#parameters-annotations)
@@ -41,9 +33,7 @@
 * [@FormattedExpression](Programming Actions#parameters-annotations)
 
 <br>
-###Features
-***
-
+##Features
 * @UseMap
 * @UseGCM
 * Socials
@@ -53,15 +43,14 @@
 * @UseNavigationDrawer
 
 <br>
-###Specials
-***
-
+##Specials
 * @Define
 * @Extension
 * @CopyIgnore
 * @CopyName
 * @SerializeCondition
 
-Plus all the <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
+##Third Party 
+* <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
 
-And the List of <a href="https://github.com/ragunathjawahar/android-saripaar/tree/master/saripaar/src/main/java/com/mobsandgeeks/saripaar/annotation" target="_blank">Saripaar Annotations for Validations</a>
+* <a href="https://github.com/ragunathjawahar/android-saripaar/tree/master/saripaar/src/main/java/com/mobsandgeeks/saripaar/annotation" target="_blank">Saripaar Annotations for Validations</a>
