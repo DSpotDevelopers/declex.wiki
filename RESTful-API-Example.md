@@ -1,6 +1,4 @@
 ```java
-@UseModel
-@LocalDBModel( defaultQuery = "current=1")
 
 @ServerModel(
         baseUrl= Config.SERVER,
@@ -39,6 +37,7 @@
 )
 
 @EBean
+@UseModel
 public class User extends BaseModel {
     @Model
     static Token_ token;
