@@ -1,39 +1,39 @@
 ```java
 
 @ServerModel(
-        baseUrl = Config.SERVER,
-        getHeaders = "Authorization=Bearer {token.getAccessToken()}"
+    baseUrl= Config.SERVER,
+    getHeaders = "Authorization=Bearer {token.getAccessToken()}",
 
-        load = {
-                @ServerRequest(
-                        name = "list",
-                        action = "user"
-                ),
-                @ServerRequest(
-                        name = "read",
-                        action = "user/{remote_id}"
-                )
-        },
+    load = {
+        @ServerRequest(
+            name = "list",
+            action = "user"
+        ),
+        @ServerRequest(
+            name = "read",
+            action = "user/{remote_id}"
+        )
+    },
 
-        put = {
-                @ServerRequest(
-                        name = "create",
-                        method = ServerRequest.RequestMethod.Post,
-                        action = "user",
-                        model = "this"
-                ),
-                @ServerRequest(
-                        name = "update",
-                        method = ServerRequest.RequestMethod.Put,
-                        action = "user/{remote_id}",
-                        model = "this"
-                ),
-                @ServerRequest(
-                        name = "delete",
-                        method = ServerRequest.RequestMethod.Delete,
-                        action = "user/{remote_id}"
-                )
-        }
+    put = {
+        @ServerRequest(
+            name = "create",
+            method = ServerRequest.RequestMethod.Post,
+            action = "user",
+            model = "this"
+        ),
+        @ServerRequest(
+            name = "update",
+            method = ServerRequest.RequestMethod.Put,
+            action = "user/{remote_id}",
+            model = "this"
+        ),
+        @ServerRequest(
+            name = "delete",
+            action = "user/{remote_id}",
+            method = ServerRequest.RequestMethod.Delete
+        )
+    }
 )
 
 @EBean
