@@ -11,6 +11,7 @@
 * [@AfterPut](Models#methods-after-loading-and-putting-a-model)
 * [@PutOnAction](Events-and-Actions-in-Model-Injection#putonaction)
 
+<br>
 ###Events
 ***
 
@@ -21,6 +22,7 @@
 * [@UpdateOnEvent](Events-and-Actions-in-Model-Injection#updateonevent)
 * [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
+<br>
 ###Views Population and Data Recollection
 ***
 
@@ -28,6 +30,7 @@
 * [@Recollector](Recollecting Data)
 * [@AdaperClass](Populating Views)
 
+<br>
 ###Actions
 ***
 
@@ -37,6 +40,7 @@
 * [@Field](Programming Actions#parameters-annotations)
 * [@FormattedExpression](Programming Actions#parameters-annotations)
 
+<br>
 ###Features
 ***
 
@@ -48,6 +52,7 @@
 * @UseNavigationDrawerFragment
 * @UseNavigationDrawer
 
+<br>
 ###Specials
 ***
 
