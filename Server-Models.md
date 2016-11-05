@@ -19,27 +19,27 @@ String baseUrl();
 ``` 
 ***  
 
-> A single route or a list of routes that will be accessed with HTTP GET method to download the model. This parameter supports [Formatted Syntax](Formatted Syntax).
+> A single route that will be accessed with HTTP GET method to download the model. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
-String[] get() default {""};
+String get() default "";
 ``` 
 ***  
 
 > Headers to be passed to the routes specified in the "get" parameter.
 ```java
-String[] getHeader() default {""};
+String[] getHeaders() default {""};
 ``` 
 ***  
 
-> A single route or a list of routes that will be accessed with HTTP POST method to upload the model. This parameter supports [Formatted Syntax](Formatted Syntax).
+> A single route that will be accessed with HTTP POST method to upload the model. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
-String[] post() default {""};
+String post() default {""};
 ``` 
 ***  
 
 > Headers to be passed to the routes specified in the "post" parameter. This parameter supports [Formatted Syntax](Formatted Syntax).
 ```java
-String[] postHeader() default {""};
+String[] postHeaders() default {""};
 ``` 
 ***  
 
@@ -47,7 +47,13 @@ String[] postHeader() default {""};
 * PostType.Body: Will send in the body of the POST request a JSON representing the current object.
 * PostType.Fields: Will encode every field in the body of the POST request using a Form Encoded Format, similar to an HTML Form Post.
 ```java
-ServerModel.PostType[] postType() default {ServerModel.PostType.Body};
+RequestType[] postType() default RequestType.Body;
+``` 
+***  
+
+> List of fields that will be sent with the request. By default, all the fields are sent.
+```java
+String[] postFields() default "";
 ``` 
 ***  
 
@@ -69,7 +75,49 @@ String defaultQuery() default "";
 ```
 ***
 
-### Debuggin the request result
+> Simulate the server response with mocked data.
+```java
+boolean mock() default false;
+String mockResult() default "";
+```
+***
+
+> Specify a list of named requests for load or put methods, 
+```java
+ServerRequest[] load() default @ServerRequest(action="NONE");
+ServerRequest[] put() default @ServerRequest(action="NONE");
+```
+***
+
+### Server Requests
+
+With the ServerRequest annotation, that is passed as an array to the load or put parameters of the @ServerModel, a more complex API can be spacified for the model.
+
+```java
+public @interface ServerRequest {
+	String name() default "";
+	
+	RequestMethod method() default RequestMethod.Default;
+	RequestType type() default RequestType.Body;
+	
+	String action();
+	String[] headers() default "";
+	
+	String[] fields() default "";
+	
+	String model() default "";
+	Class<?> modelClass() default Object.class;
+	
+	boolean mock() default false;
+	String mockResult() default "";
+	
+	public enum RequestMethod {Default, Delete, Get, Head, Post, Put, Patch}
+	public enum RequestType {Body, Fields}
+}
+```
+
+
+### Debugging the request result
 
 To debug or get more information of the specific request made to the server, it can be declared a static method that takes as a parameter the Response object from the server
 
@@ -78,7 +126,6 @@ static void getResponse(Response response) {
    //Do something with the response
 }
 ```
-
 
 ### Method executed when the model is successfully downloaded
 
