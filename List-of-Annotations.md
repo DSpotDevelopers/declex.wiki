@@ -23,7 +23,7 @@ Views Population and Data Recollection
 
 * [@Populator](Populating Views)
 * [@Recollector](Recollecting Data)
-
+* [@AdaperClass](Populating Views)
 
 Actions
 
