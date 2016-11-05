@@ -1,7 +1,7 @@
 ```java
 
 @ServerModel(
-        baseUrl= Config.SERVER,
+        baseUrl = Config.SERVER,
         getHeaders = "Authorization=Bearer {token.getAccessToken()}"
 
         load = {
