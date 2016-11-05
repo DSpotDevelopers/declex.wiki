@@ -116,6 +116,19 @@ public @interface ServerRequest {
 }
 ```
 
+Most of the parameters are the same with the same behavior, introducing two new parameters:
+
+> Each @ServerRequest should have a value assigned to action, it is a string to name this request. It will be used to select this request from others when a Load or Put is triggered over a @Model.
+```java
+String action();
+```
+***
+
+> Permits use any HTTP Verb in the call. The Default values are POST for Put methods, and GET for Load methods.
+```java
+RequestMethod method() default RequestMethod.Default;
+```
+***
 
 ### Debugging the request result
 
@@ -142,4 +155,5 @@ The string parameters "query" and "orderBy" are totally optional, so you can omi
 
 **Example**
 
+* [RESTful API Example](RESTful API Example)
 * [Server Models Example](Server Models Example)
