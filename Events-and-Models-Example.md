@@ -20,12 +20,15 @@ public class User extends Model {
     boolean friends;  //Indicates that the user is a friend of the logged user.
     boolean current; //Indicates that the user is the logged in user.
 
-    void serverModelLoaded(String query) {
+    @AfterLoad
+    @ServerModel
+    void afterLoad(String query) {
         friends = true;
         FriendsDownloaded_.create("User " + query + " friends downloaded successfully!").postEvent();
     }
 
-    void afterPut() {
+    @AfterPut
+    void sendUpdate() {
         UpdateFriends_.post();
     }
 }
