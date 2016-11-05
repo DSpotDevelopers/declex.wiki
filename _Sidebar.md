@@ -1,3 +1,5 @@
+03/11/2016: (DecleX 1.0 is available now)[https://github.com/smaugho/declex/releases/tag/v1.0]
+
 * [Home](Home)
 * [Models](Models)
   + [Locally Stored Models](Locally Stored Models)
