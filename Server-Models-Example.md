@@ -10,7 +10,16 @@ Let's declare our user model:
 ```java
 @ServerModel(
     baseUrl="http://app.user-friends.com",
-    get={"/user/{query}", "/friends/{query}"}
+    load = {
+        @ServerRequest(
+            name = "info",
+            action = "/user/{query}"
+        ),
+        @ServerRequest(
+            name = "friends",
+            action = "/friends/{query}"
+        )
+    } 
     post="/user"
 )
 @UseModel
@@ -54,8 +63,8 @@ public class UserProfileActivity extends Activity {
     @Extra
     int user_id;
 
-    //OrderBy will select the API url at index 0 ("/user/{query}")
-    @Model(async=true, query="{user_id}", orderBy="0") 
+    //OrderBy will select the API url with the action equals to "info"
+    @Model(async=true, query="{user_id}", orderBy="info") 
     User_ user;
 }
 ```
@@ -68,8 +77,8 @@ public class UserProfileActivity extends Activity {
     @Extra
     int user_id;
 
-    //OrderBy will select the API url at index 1 ("/friends/{query}")
-    @Model(async=true, query="{user_id}", orderBy="1") 
+    //OrderBy will select the API url with the action equals to "friends"
+    @Model(async=true, query="{user_id}", orderBy="friends") 
     List<User_> friends;
 }
 ```
