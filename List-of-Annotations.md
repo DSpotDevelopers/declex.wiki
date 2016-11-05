@@ -28,9 +28,9 @@ Actions
 
 * [@Action](Actions)
 * [@ActionFor](Programming Actions)
-* [@Assignable](Actions#parameters-annotations)
-* [@Field](Actions#parameters-annotations)
-* [@FormattedExpression](Actions#parameters-annotations)
+* [@Assignable](Programming Actions#parameters-annotations)
+* [@Field](Programming Actions#parameters-annotations)
+* [@FormattedExpression](Programming Actions#parameters-annotations)
 
 Features
 
