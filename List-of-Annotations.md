@@ -49,5 +49,8 @@ Specials
 * @Extension
 * @CopyIgnore
 * @CopyName
+* @SerializeCondition
 
 Plus all the <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
+
+And the List of <a href="https://github.com/ragunathjawahar/android-saripaar/tree/master/saripaar/src/main/java/com/mobsandgeeks/saripaar/annotation" target="_blank">Saripaar Annotations for Validations</a>
