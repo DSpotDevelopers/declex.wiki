@@ -62,3 +62,11 @@ When a Recollector is applied to a Model, if any Event or Action is used to Put 
 User user;
 ```
 
+### Validating
+
+```java
+@Model
+@Recollector(validate=true)
+@PutOnAction(R.id.btnSave)
+User user;
+```
