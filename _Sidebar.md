@@ -5,6 +5,7 @@
   + Examples
     - [Models Example](Models Example)
     - [Locally Stored Models](Locally Stored Models Example)
+    - [RESTful API](RESTful API Example)
     - [Server Models](Server Models Example)
 * [Events](Events)
   + [Events and Actions in Model Injection](Events and Actions in Model Injection)
