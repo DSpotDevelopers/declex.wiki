@@ -43,6 +43,15 @@ $InformationFragment btnLogin;
 $EventReceivedFragment onMessageReceived;
 ```
 
+##Parameters for the Actions in Fields
+
+Parameters can be specified, assigning to the field the action constructor:
+
+```java
+@Click
+$MainActivity btnLogin = $MainActivity().extraParam("Cool!");
+```
+
 ##Actions in methods
 
 The actions in methods are a powerful and the most efficient way to describe an action to be executed after a specific event is triggered.
