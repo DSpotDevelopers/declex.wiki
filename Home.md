@@ -18,7 +18,7 @@ public class LoginActivity extends Activity {
                       .positiveButton("Continue").negativeButton("Cancelled");
 
         if ($AlertDialog.NegativeButtonPressed) {
-            $Toast("You can use a different view to log in");
+            $Toast("Cancelled!");
         }
 
         $FacebookLogin();
