@@ -21,7 +21,7 @@ public class LoginActivity extends Activity {
             $Toast("You can use a different view to log in");
         }
 
-        $FracebookLogin();
+        $FacebookLogin();
         $MainActivity();
         finish();
     }
