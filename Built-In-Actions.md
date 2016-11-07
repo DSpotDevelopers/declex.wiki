@@ -24,6 +24,8 @@ Any event created in DecleX will have its corresponding action. The Action name 
 
 * **$AlertDialog**: Alert Dialog Wrapper
 * **$ProgressDialog**: Progress Dialog Wrapper
+* **$DateDialog**: Date Picker Dialog Wrapper
+* **$TimeDialog**: Time Picker Dialog Wrapper
 * **$Toast**: Toast Wrapper
 
 **See Also:**
