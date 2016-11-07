@@ -2,7 +2,6 @@
 
 * [Home](Home)
 * [Examples](Examples)
-
 * [Models](Models)
   + [Locally Stored Models](Locally Stored Models)
   + [Server Models](Server Models)
@@ -23,7 +22,6 @@
 * [Actions](Actions)
  + [Built-In Actions](Built-In Actions)
  + [Programming Actions](Programming Actions)
-
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
