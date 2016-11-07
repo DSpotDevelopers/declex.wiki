@@ -1,6 +1,8 @@
 03/11/2016: [**DecleX 1.0 is available now**](https://github.com/smaugho/declex/releases/tag/1.0)
 
 * [Home](Home)
+* [Examples](Examples)
+
 * [Models](Models)
   + [Locally Stored Models](Locally Stored Models)
   + [Server Models](Server Models)
@@ -21,6 +23,7 @@
 * [Actions](Actions)
  + [Built-In Actions](Built-In Actions)
  + [Programming Actions](Programming Actions)
+
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
