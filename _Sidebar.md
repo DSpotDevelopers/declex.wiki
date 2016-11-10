@@ -25,4 +25,6 @@
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
+* Articles
+ + [Ultimate form of Views Injection](http://smaugho.blogspot.com/2016/11/ultimate-form-of-views-injection.html)
 
