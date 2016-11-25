@@ -3,7 +3,7 @@ Actions can be easily programmed, here is shown an action to Wait for a specific
 ```java
 @ActionFor(value = "Wait")
 @EBean
-public class WaitHolder  {
+public class WaitActionHolder  {
 
     private CountDownTimer countDownTimer;
     private long countDownTime;
