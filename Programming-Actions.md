@@ -61,7 +61,7 @@ It is recommended to declare this methods as protected (or without modifier) in 
 
 ## Processors
 
-The actions can have a processor to interpret the action and crate a much complex code from it.
+The actions can have a processor to interpret the action and crate a more complex code from it.
 
 Ex. [Recollect] (https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/RecollectActionHolder.java) and its processor [RecollectActionProcessor](https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/processor/RecollectActionProcessor.java)
 
