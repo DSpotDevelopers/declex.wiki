@@ -33,6 +33,16 @@ public class WaitHolder  {
 }
 ```
 
+In the code, this action will be call simply like this:
+
+```java
+@Action
+void waitAndDoSomething() {
+    $Wait(2500);
+    doSomething();
+}
+```
+
 ## Action Life Cycle
 
 Each action should have the following methods:
