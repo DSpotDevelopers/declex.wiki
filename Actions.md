@@ -2,7 +2,7 @@ Actions permit to write easy to understand and clean code in java, adding simpli
 
 ## Using Actions
 
-Action language can be used with any method or field annotated with:
+Action language can be used only with methods or fields annotated with:
 
 * @Action
 * @AfterInject, @AfterViews (only for fields)
