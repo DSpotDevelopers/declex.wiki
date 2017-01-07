@@ -13,7 +13,7 @@ void onSomethingHappened() {
 }
 ```
 
-This will create the SomethingHappened event class inside the enclosing class package. 
+This will create the SomethingHappened event class. 
 
 For adding fields to the generated event, a string should be supplied to the annotation, indicating the field name and field class, ex: fieldName: String
 ```java
