@@ -153,17 +153,15 @@ void sendInfo() {
 
 If a value is needed from within the context, the dollar sign can be used to injected, for instance, to access to the variables of a normal java listener (like the position of the item that was selected). 
 
->Ex.: Accessing to the model of a List Populator:
+>Ex.: Accessing to the variables returned by a DatePickerDialog:
 
 ```java
-@Model
-@Populator
-List<User_> users;
-
-@ItemClick
-void usersItemClicked() {
-    User_ $model = null;
-    $Toast("The selected user was {$model.getName()}");
+@Click
+void selectDate() {
+    $DateDialog();
+      
+    int $year = 0, $month = 0, $day = 0;
+    //Do something with the variables. 
 }
 ```
 
