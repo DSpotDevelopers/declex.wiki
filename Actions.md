@@ -151,7 +151,7 @@ void sendInfo() {
 
 ### Any variable can be injected using the "$" symbol:
 
-If a value is needed from within the context, the dollar sign can be used to injected, for instance, to access to the variables of a normal java listener (like the position of the item that was selected). 
+If a value is needed from within the context, the dollar sign can be used to inject it, for instance, to access to the variables of a normal java listener (like the position of the item that was selected, or the values presented in the listener). 
 
 >Ex.: Accessing to the variables returned by a DatePickerDialog:
 
