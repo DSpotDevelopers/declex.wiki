@@ -64,6 +64,7 @@ To catch an event in any Enhanced Component, the component should be annotated w
 @EActivity(R.layout.activity_answers)
 public class MyActivity extends Activity {
 
+    @Event
     void onSomethingHappened(String fieldName) {
         
     }
