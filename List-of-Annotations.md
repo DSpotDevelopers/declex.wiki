@@ -29,15 +29,6 @@
 * [@Field](Programming Actions#parameters-annotations)
 * [@FormattedExpression](Programming Actions#parameters-annotations)
 
-##Features
-* @UseMap
-* @UseGCM
-* Socials
-  + @UseFacebookSDK
-  + @UseGoogleSDK
-* @UseNavigationDrawerFragment
-* @UseNavigationDrawer
-
 ##Specials
 * @Define
 * @Extension
@@ -48,3 +39,12 @@
 ##Third Party 
 * <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
 * <a href="https://github.com/ragunathjawahar/android-saripaar/tree/master/saripaar/src/main/java/com/mobsandgeeks/saripaar/annotation" target="_blank">Saripaar Annotations for Validations</a>
+
+##Features Library
+* @UseMap
+* @UseGCM
+* Socials
+  + @UseFacebookSDK
+  + @UseGoogleSDK
+* @UseNavigationDrawerFragment
+* @UseNavigationDrawer
