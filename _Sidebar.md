@@ -1,4 +1,4 @@
-03/11/2016: [**DecleX 1.1 is available now**](https://github.com/smaugho/declex/releases/tag/1.1)
+03/11/2016: [**DecleX 1.2 is available now**](https://github.com/smaugho/declex/releases/tag/1.2)
 
 * [Home](Home)
 * [Examples](Examples)
