@@ -1,8 +1,8 @@
-To populate a view with a model, we annotate the model injected field with @Populator. 
+To populate a view with a model, we annotate the model injected field with @Populate. 
 
 ```java
 @Model
-@Populator
+@Populate
 User user;
 ```
 
@@ -25,7 +25,7 @@ To populate an AdapterView (ListView, GridView, Spinner, Gallery) or a RecyclerV
 
 ```java
 @Model
-@Populator
+@Populate
 List<User> users;
 ```
 
@@ -58,7 +58,7 @@ In the case of populating a RecyclerView, it should be initialized with the Layo
 A special case, is when you want to Populate a list with only Strings, let's say a grid view with images, and a List of all the URL is available, in this case, your layout for the items should have one element with the id `text`. Example of a Grid View with images:
 
 ```java
-@Populator
+@Populate
 List<String> images;
 ```
 
@@ -98,7 +98,7 @@ User user;
 
 ### Populator methods and View Injection in methods
 
-A method can be annotated with `@Populator` to inject the Views that has been populated in order to add extra configurations:
+A method can be annotated with `@Populate` to inject the Views that has been populated in order to add extra configurations:
 
 ```java
 
@@ -108,12 +108,12 @@ User user;
 @Model
 List<User> friends;
 
-@Populator
+@Populate
 void user(ImageView user_image) {
     //Do something with the current user image
 }
 
-@Populator
+@Populate
 void friends(ImageView user_image, TextView user_name) {
     //Do something with the friend user_image or user_name
 }
@@ -141,11 +141,11 @@ Populators can also be used to inflate Layouts using the injected model, for ins
 ```java
 
 @Model
-@Populator(R.id.header_user)
+@Populate(R.id.header_user)
 User user;
 
 
-@Populator
+@Populate
 void user(ListView user_friends, View header_user) {
     user_friends.addHeaderView(header_user);
 }
@@ -180,10 +180,10 @@ Primitives and Strings can also be populated, to use this, you should assign an 
 @EActivity(R.layout.activity_enhanced)
 public class EnhancedActivity extends Activity {
 
-    @Populator
+    @Populate
     String text;
 
-    @Populator
+    @Populate
     int age;
 }
 ```
@@ -194,7 +194,7 @@ When a Populator is applied to a Model, if any Event or Action is used to Load o
 
 ```java
 @Model
-@Populator
+@Populate
 @UpdateOnEvent(UpdateUIEvent.class)
 User user;
 ```
