@@ -18,7 +18,7 @@
   + [Recollecting Data](Recollecting Data)
   + [Validating](Validating)
   + Examples
-    - [Populator and Recollector Example](Populator and Recollector Example)
+    - [Populating and Recollecting Example](Populating and Recollecting Example)
 * [Actions](Actions)
  + [Built-In Actions](Built-In Actions)
  + [Programming Actions](Programming Actions)
