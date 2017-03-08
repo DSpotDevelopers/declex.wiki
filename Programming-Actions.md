@@ -33,7 +33,7 @@ public class WaitActionHolder  {
 }
 ```
 
-In the code, this action will be call simply like this:
+In the code, this action will be called simply like this:
 
 ```java
 @Action
