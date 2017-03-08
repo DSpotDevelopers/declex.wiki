@@ -19,8 +19,6 @@ The recollection of data is also validated.
         )
     }
 )
-@UseModel 
-@EBean
 public class User extends Model {
     int remote_id;
     
@@ -52,7 +50,7 @@ public class User extends Model {
 public class LoginActivity extends Activity {
     @Model 
     @UseModel
-    @Recollector(validate=true)
+    @Recollect(validate=true)
     User_ user;
 
     @Click
@@ -74,8 +72,8 @@ public class LoginActivity extends Activity {
 ```java
 public class MainActivity extends Activity {
     @Model
-    @Populator
-    @Recollector(validate=true)
+    @Populate
+    @Recollect(validate=true)
     User user;
 
     @Click
