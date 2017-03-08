@@ -10,7 +10,7 @@ Any event created in DecleX will have its corresponding action. The Action name 
 
 ## Model Operations
 
-* **$GetModel**: Loads the model that is passed as parameter
+* **$LoadModel**: Loads the model that is passed as parameter
 * **$PutModel**: Puts the model that is passed as parameter
 * **$Recollect**: Recollect the model that is passed as parameter
 * **$Populate**: Populate the model that is passed as parameter
@@ -27,6 +27,7 @@ Any event created in DecleX will have its corresponding action. The Action name 
 * **$DateDialog**: Date Picker Dialog Wrapper
 * **$TimeDialog**: Time Picker Dialog Wrapper
 * **$Toast**: Toast Wrapper
+* **$Animate**: Animates a View given an animation resource. 
 
 **See Also:**
 
