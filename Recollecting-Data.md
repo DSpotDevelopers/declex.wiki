@@ -1,8 +1,8 @@
-To recollect all the data written by an user to a model, we annotate the model injected field with @Recollector. 
+To recollect all the data written by an user to a model, we annotate the model injected field with @Recollect. 
 
 ```java
 @Model
-@Recollector
+@Recollect
 User user;
 ```
 
@@ -44,10 +44,10 @@ Primitives and Strings can also be recollected from the user interface, to use t
 @EActivity(R.layout.activity_enhanced)
 public class EnhancedActivity extends Activity {
 
-    @Recollector
+    @Recollect
     String text;
 
-    @Recollector
+    @Recollect
     int age;
 }
 ```
@@ -57,7 +57,7 @@ When a Recollector is applied to a Model, if any Event or Action is used to Put 
 
 ```java
 @Model
-@Recollector
+@Recollect
 @PutOnAction(R.id.btnSave)
 User user;
 ```
@@ -66,7 +66,7 @@ User user;
 
 ```java
 @Model
-@Recollector(validate=true)
+@Recollect(validate=true)
 @PutOnAction(R.id.btnSave)
 User user;
 ```
