@@ -18,8 +18,8 @@
 * [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
 ##Views Population and Data Recollection
-* [@Populator](Populating Views)
-* [@Recollector](Recollecting Data)
+* [@Populate](Populating Views)
+* [@Recollect](Recollecting Data)
 * [@AdaperClass](Populating Views)
 
 ##Actions
@@ -40,7 +40,7 @@
 * <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
 * <a href="https://github.com/ragunathjawahar/android-saripaar/tree/master/saripaar/src/main/java/com/mobsandgeeks/saripaar/annotation" target="_blank">Saripaar Annotations for Validations</a>
 
-##Features Library
+##Features Library (under development)
 * @UseMap
 * @UseGCM
 * Socials
