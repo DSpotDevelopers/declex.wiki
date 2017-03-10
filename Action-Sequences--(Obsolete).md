@@ -70,6 +70,6 @@ public void someMethod() {
 
 **See also**
 
-* [About Flow Control](About Flow Control (Obsolete))
-* [Action Types](Action Types (Obsolete))
-* [Available Actions](Avaiblable Actions (Obsolete))
+* [About Flow Control (Obsolete)](About Flow Control (Obsolete))
+* [Action Types (Obsolete)](Action Types (Obsolete))
+* [Available Actions (Obsolete)](Avaiblable Actions (Obsolete))
