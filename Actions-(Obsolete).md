@@ -4,20 +4,20 @@ Actions define the flow of the application once they have been fired. How it is 
 
 There's several structures you can use to control your actions execution:
 
-* [Action Parameters](About-flow-control#action-parameters)
-* [Executing java code](About-flow-control#executing-java-code)
-* [Conditionals](About-flow-control#conditionals)
+* [Action Parameters](About-flow-control (Obsolete)#action-parameters)
+* [Executing java code](About-flow-control (Obsolete)#executing-java-code)
+* [Conditionals](About-flow-control (Obsolete)#conditionals)
 
 Actions in DecleX are initiated by: 
 
-* [The User Interface](Action Types#the-user-interface)
-* [On Events](Action Types#on-events)
-* [Existing Methods](Action Types#existing-methods)
+* [The User Interface](Action Types (Obsolete)#the-user-interface)
+* [On Events](Action Types (Obsolete)#on-events)
+* [Existing Methods](Action Types (Obsolete)#existing-methods)
 
 There's a set of available actions in DecleX
 
-* [Enhanced Activities](Available-Actions#enhanced-activities)
-* [Enhanced Fragments](Available-Actions#enhanced-fragments)
-* [Events](Available-Actions#events)
-* [Models](Available-Actions#models)
-* [Android Components](Available-Actions#android-components)
+* [Enhanced Activities](Available-Actions (Obsolete)#enhanced-activities)
+* [Enhanced Fragments](Available-Actions (Obsolete)#enhanced-fragments)
+* [Events](Available-Actions (Obsolete)#events)
+* [Models](Available-Actions (Obsolete)#models)
+* [Android Components](Available-Actions (Obsolete)#android-components)
