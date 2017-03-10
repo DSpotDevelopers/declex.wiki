@@ -160,6 +160,6 @@ AlertDialog btnAction;
 
 **See also**
 
-* [About Flow Control](About Flow Control (Obsolete))
-* [Action Types](Action Types (Obsolete))
-* [Action Sequences](Action Sequences (Obsolete))
+* [About Flow Control (Obsolete)](About Flow Control (Obsolete))
+* [Action Types (Obsolete)](Action Types (Obsolete))
+* [Action Sequences (Obsolete)](Action Sequences (Obsolete))
