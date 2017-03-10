@@ -40,7 +40,7 @@ String defaultQuery() default "";
 
 ## Configuring the Application to use ActiveAndroid:
 
-To configure your application to use ActiveAndroid ORM and @LocalDBModel, it is enough to add to the Application class the annotation @UseLocalDB
+To configure your application to use ActiveAndroid ORM and @LocalDBModel, it is enough to add to the Application class the annotation @UseLocalDB. The application class should be annotated with @EApplication as well. 
 
 ```java
 @UseLocalDB
@@ -49,7 +49,7 @@ public class MyApplication extends Application {
 }
 ```
 
-Remember to point to this object in the Manifest
+It is mandatory to reference to the enhanced application object in your AndroidManifest.xml
 
 ```xml
 <application
