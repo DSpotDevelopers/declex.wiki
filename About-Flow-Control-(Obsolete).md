@@ -58,6 +58,6 @@ MainActivity btnAction2;
 
 **See also**
 
-* [Action Types](Action Types)
-* [Available Actions](Avaiblable Actions)
-* [Action Sequences](Action Sequences)
+* [Action Types](Action Types (Obsolete))
+* [Available Actions](Avaiblable Actions (Obsolete))
+* [Action Sequences](Action Sequences (Obsolete))
