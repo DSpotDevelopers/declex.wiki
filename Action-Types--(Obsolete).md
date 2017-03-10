@@ -158,6 +158,6 @@ MainActivity onCreateMethod;
 
 **See also**
 
-* [About Flow Control](About Flow Control)
-* [Available Actions](Avaiblable Actions)
-* [Action Sequences](Action Sequences)
+* [About Flow Control](About Flow Control (Obsolete))
+* [Available Actions](Avaiblable Actions (Obsolete))
+* [Action Sequences](Action Sequences (Obsolete))
