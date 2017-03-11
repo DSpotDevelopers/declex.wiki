@@ -103,9 +103,11 @@ A method can be annotated with `@Populate` to inject the Views that has been pop
 ```java
 
 @Model
+@Populate
 User user;
 
 @Model
+@Populate
 List<User> friends;
 
 @Populate
