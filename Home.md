@@ -38,7 +38,7 @@ And there's more, all the data of the logged user is stored in a model automatic
 public class MainActivity extends Activity {
 
     @Model
-    @Populator
+    @Populate
     User user;
 
 }
