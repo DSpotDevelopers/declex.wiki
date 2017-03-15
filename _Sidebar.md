@@ -26,5 +26,5 @@
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
 * Articles
- + [Ultimate form of Views Injection](http://smaugho.blogspot.com/2016/11/ultimate-form-of-views-injection.html)
+ + [Dependency Injection Into Views in Android with DecleX](https://medium.com/@smaugho/dependency-injection-into-views-in-android-with-declex-5e7b6537c3a2)
 
