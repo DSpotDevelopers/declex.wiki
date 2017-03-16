@@ -1,4 +1,4 @@
-##Models
+## Models
 * [@UseModel](Models)
 * [@Model] (Models#models-injections)
 * [@LocalDBModel](Locally-Stored-Models)
@@ -9,7 +9,7 @@
 * [@AfterPut](Models#methods-after-loading-and-putting-a-model)
 * [@PutOnAction](Events-and-Actions-in-Model-Injection#putonaction)
 
-##Events
+## Events
 * [@Event](Events)
 * [@UseEvents](Events)
 * [@UseEventBus](Events#catching-events)
@@ -17,30 +17,30 @@
 * [@UpdateOnEvent](Events-and-Actions-in-Model-Injection#updateonevent)
 * [@PutOnEvent](Events-and-Actions-in-Model-Injection#putonevent)
 
-##Views Population and Data Recollection
+## Views Population and Data Recollection
 * [@Populate](Populating-Views)
 * [@Recollect](Recollecting-Data)
 * [@AdaperClass](Populating-Views)
 
-##Actions
+## Actions
 * [@Action](Actions)
 * [@ActionFor](Programming-Actions)
 * [@Assignable](Programming-Actions#parameters-annotations)
 * [@Field](Programming-Actions#parameters-annotations)
 * [@FormattedExpression](Programming-Actions#parameters-annotations)
 
-##Specials
+## Specials
 * @Define
 * @Extension
 * @CopyIgnore
 * @CopyName
 * @SerializeCondition
 
-##Third Party 
+## Third Party 
 * <a href="https://github.com/excilys/androidannotations/wiki/AvailableAnnotations" target="_blank">List of AndroidAnnotations Annotations</a>
 * <a href="https://github.com/ragunathjawahar/android-saripaar/tree/master/saripaar/src/main/java/com/mobsandgeeks/saripaar/annotation" target="_blank">Saripaar Annotations for Validations</a>
 
-##Features Library (under development)
+## Features Library (under development)
 * @UseMap
 * @UseGCM
 * Socials
