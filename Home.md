@@ -48,7 +48,7 @@ This code is enough to display all the user information in the MainActivity (use
 ***
 
 DecleX stands over 4 Pillars: 
-  * **[Populating Views](Populating Views) and [Recollecting Data](Recollecting Data)**
+  * **[Populating Views](Populating-Views) and [Recollecting Data](Recollecting-Data)**
   * **[Actions](Actions)**. 
   * [**Models**](Models)
   * [**Events**](Events)
