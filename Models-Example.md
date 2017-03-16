@@ -4,7 +4,6 @@ This is out Model
 
 ```java
 @UseModel
-@EBean
 public class User extends Model {
     String name;
     String email;
@@ -36,6 +35,7 @@ or we can inject a List of these models, and instantiate a specific amount of th
 ```java
 @EActivity(R.layout.activity_main)
 public class EnhancedActivity extends Activity {
+
     @Model(query="count=10")
     List<User_> users;
 
