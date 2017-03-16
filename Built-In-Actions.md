@@ -32,4 +32,4 @@ Any event created in DecleX will have its corresponding action. The Action name 
 **See Also:**
 
 * [Actions](Actions)
-* [Programming Actions](Programming Actions)
+* [Programming Actions](Programming-Actions)
