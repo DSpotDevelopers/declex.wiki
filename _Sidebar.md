@@ -25,5 +25,4 @@
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
-* Articles
- + [Dependency Injection Into Views in Android with DecleX](https://android.jlelse.eu/dependency-injection-into-views-in-android-with-declex-5e7b6537c3a2)
+
