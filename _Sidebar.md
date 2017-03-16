@@ -27,4 +27,3 @@
  + [Formatted Syntax](Formatted Syntax)
 * Articles
  + [Dependency Injection Into Views in Android with DecleX](https://medium.com/@smaugho/dependency-injection-into-views-in-android-with-declex-5e7b6537c3a2)
-
