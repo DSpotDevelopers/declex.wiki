@@ -1,15 +1,14 @@
 07/03/2017: [**DecleX 1.2.1 is available now**](https://github.com/smaugho/declex/releases/tag/1.2.1)
-
 * [Home](Home)
 * [Examples](Examples)
 * [Models](Models)
-  + [Locally Stored Models](Locally Stored Models)
-  + [Server Models](Server Models)
+  + [Locally Stored Models](Locally-Stored-Models)
+  + [Server Models](Server-Models)
   + Examples
-    - [Models Example](Models Example)
-    - [Locally Stored Models](Locally Stored Models Example)
-    - [RESTful API](RESTful API Example)
-    - [Server Models](Server Models Example)
+    - [Models Example](Models-Example)
+    - [Locally Stored Models](Locally-Stored-Models-Example)
+    - [RESTful API](RESTful-API-Example)
+    - [Server Models](Server-Models-Example)
 * [Events](Events)
   + [Events and Actions in Model Injection](Events and Actions in Model Injection)
   + [Events and Models Example](Events and Models Example)
@@ -25,4 +24,5 @@
 * Others
  + [List of Annotations](List of Annotations)
  + [Formatted Syntax](Formatted Syntax)
-
+* Articles
+ + [Dependency Injection Into Views in Android with DecleX](https://android.jlelse.eu/dependency-injection-into-views-in-android-with-declex-5e7b6537c3a2)
