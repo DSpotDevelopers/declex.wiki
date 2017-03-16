@@ -1,6 +1,6 @@
 ## Models
 * [@UseModel](Models)
-* [@Model] (Models#models-injections)
+* [@Model](Models#models-injections)
 * [@LocalDBModel](Locally-Stored-Models)
 * [@LocalDBTransaction](Locally-Stored-Models)
 * [@UseLocalDB](Locally-Stored-Models#configuring-the-application-to-use-activeandroid)
