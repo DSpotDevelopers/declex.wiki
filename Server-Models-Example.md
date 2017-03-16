@@ -22,8 +22,6 @@ Let's declare our user model:
     } 
     post="/user"
 )
-@UseModel
-@EBean
 public class User extends Model {
     @Column int id;  //Id of the user in the server
 
