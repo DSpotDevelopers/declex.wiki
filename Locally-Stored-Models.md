@@ -4,8 +4,6 @@ They should extend from the class com.activeandroid.Model:
 
 ```java
 @LocalDBModels
-@UseModel
-@EBean
 public class MyModel extends Model {
 
 }
