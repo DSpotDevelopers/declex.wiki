@@ -10,19 +10,19 @@
     - [RESTful API](RESTful-API-Example)
     - [Server Models](Server-Models-Example)
 * [Events](Events)
-  + [Events and Actions in Model Injection](Events and Actions in Model Injection)
-  + [Events and Models Example](Events and Models Example)
+  + [Events and Actions in Model Injection](Events-and-Actions-in-Model-Injection)
+  + [Events and Models Example](Events-and-Models-Example)
 * Views Populations and Data Recollection
-  + [Populating Views](Populating Views)
-  + [Recollecting Data](Recollecting Data)
+  + [Populating Views](Populating-Views)
+  + [Recollecting Data](Recollecting-Data)
   + [Validating](Validating)
   + Examples
-    - [Populating and Recollecting Example](Populating and Recollecting Example)
+    - [Populating and Recollecting Example](Populating-and-Recollecting-Example)
 * [Actions](Actions)
- + [Built-In Actions](Built-In Actions)
- + [Programming Actions](Programming Actions)
+ + [Built-In Actions](Built-In-Actions)
+ + [Programming Actions](Programming-Actions)
 * Others
- + [List of Annotations](List of Annotations)
- + [Formatted Syntax](Formatted Syntax)
+ + [List of Annotations](List-of-Annotations)
+ + [Formatted Syntax](Formatted-Syntax)
 * Articles
  + [Dependency Injection Into Views in Android with DecleX](https://android.jlelse.eu/dependency-injection-into-views-in-android-with-declex-5e7b6537c3a2)
