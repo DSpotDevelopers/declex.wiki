@@ -155,5 +155,5 @@ The string parameters "query" and "orderBy" are totally optional, so you can omi
 
 **Example**
 
-* [RESTful API Example](RESTful API Example)
-* [Server Models Example](Server Models Example)
+* [RESTful API Example](RESTful-API-Example)
+* [Server Models Example](Server-Models-Example)
