@@ -6,7 +6,6 @@ Basic usage:
 ```java
 
 @UseModel
-@EBean
 public class MyModel {
 
 }
