@@ -167,7 +167,7 @@ void selectDate() {
 
 ### Formatted Syntax
 
-The [Formatted Syntax](Formatted Syntax) can be used in most of the methods in actions that accepts a String as parameter.
+The [Formatted Syntax](Formatted-Syntax) can be used in most of the methods in actions that accepts a String as parameter.
 
 Ex.:
 
