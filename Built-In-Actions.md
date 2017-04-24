@@ -27,9 +27,10 @@ Any event created in DecleX will have its corresponding action. The Action name 
 * **$DateDialog**: Date Picker Dialog Wrapper
 * **$TimeDialog**: Time Picker Dialog Wrapper
 * **$Toast**: Toast Wrapper
+* **$Notification** Notification Wrapper
 * **$Animate**: Animates a View given an animation resource. 
 
 **See Also:**
 
 * [Actions](Actions)
-* [Programming Actions](Programming Actions)
+* [Programming Actions](Programming-Actions)

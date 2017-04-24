@@ -20,14 +20,14 @@ When annotating fields, an action can be executed immediately after the field el
 
 The field name can be:
 
-###A method
+### A method
 
 ```java
 @Action
 $FragmentLogin onCreate;
 ```
 
-###The id of an element in the layout
+### The id of an element in the layout
 
 ```java
 @Click
@@ -37,13 +37,13 @@ $MainActivity btnLogin;
 $InformationFragment btnLogin; 
 ```
 
-###An event
+### An event
 ```java
 @Action
 $EventReceivedFragment onMessageReceived;
 ```
 
-##Parameters for the Actions in Fields
+## Parameters for the Actions in Fields
 
 Parameters can be specified, assigning to the field the action constructor:
 
@@ -52,7 +52,7 @@ Parameters can be specified, assigning to the field the action constructor:
 $MainActivity btnLogin = $MainActivity().extraParam("Cool!");
 ```
 
-##Actions in methods
+## Actions in methods
 
 The actions in methods are a powerful and the most efficient way to describe an action to be executed after a specific event is triggered.
 
@@ -167,7 +167,7 @@ void selectDate() {
 
 ### Formatted Syntax
 
-The [Formatted Syntax](Formatted Syntax) can be used in most of the methods in actions that accepts a String as parameter.
+The [Formatted Syntax](Formatted-Syntax) can be used in most of the methods in actions that accepts a String as parameter.
 
 Ex.:
 
@@ -186,5 +186,5 @@ void showInformation(String information) {
 
 **See Also:**
 
-* [Built-In Actions](Built-In Actions)
-* [Programming Actions](Programming Actions)
+* [Built-In Actions](Built-In-Actions)
+* [Programming Actions](Programming-Actions)

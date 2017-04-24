@@ -5,8 +5,6 @@ These models are annotated with @ServerModel, they will be automatically downloa
         baseUrl= "http://example.com",
         get="/data"
 )
-@UseModel
-@EBean
 public class MyModel extends Model {
 
 }
@@ -142,9 +140,11 @@ static void getResponse(Response response) {
 
 ### Method executed when the model is successfully downloaded
 
-When a field is injected successfully from a Server Model (it means that the information was downloaded from the Server Successfully), a method named "serverModelLoaded" is triggered. This method is totally optional.
+When a field is injected successfully from a Server Model (it means that the information was downloaded from the Server Successfully), the method @AfterLoad filtered with @ServerModel will be called. This method is totally optional.
 
 ```java
+@AfterLoad
+@ServerModel
 void serverModelLoaded(String query, String orderBy) {
     //Do something with the data
 }
@@ -155,5 +155,5 @@ The string parameters "query" and "orderBy" are totally optional, so you can omi
 
 **Example**
 
-* [RESTful API Example](RESTful API Example)
-* [Server Models Example](Server Models Example)
+* [RESTful API Example](RESTful-API-Example)
+* [Server Models Example](Server-Models-Example)

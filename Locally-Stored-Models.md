@@ -4,8 +4,6 @@ They should extend from the class com.activeandroid.Model:
 
 ```java
 @LocalDBModels
-@UseModel
-@EBean
 public class MyModel extends Model {
 
 }
@@ -58,7 +56,7 @@ It is mandatory to reference to the enhanced application object in your AndroidM
 
 **Example**
 
-* [Locally Stored Models Example](Locally Stored Models Example)
+* [Locally Stored Models Example](Locally-Stored-Models-Example)
 
 **See also**
 

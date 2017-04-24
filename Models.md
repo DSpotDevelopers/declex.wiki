@@ -6,7 +6,6 @@ Basic usage:
 ```java
 
 @UseModel
-@EBean
 public class MyModel {
 
 }
@@ -87,11 +86,11 @@ void myMethodWhenPut(String query, String orderBy) {
 
 **Example:**
 
-* [Models Example](Models Example)
+* [Models Example](Models-Example)
 
 **See Also:**
 
-* [Locally Stored Models](Locally Stored Models)
-* [Server Models](Server Models)
-* [Events and Actions in Model Injection](Events and Actions in Model Injection)
+* [Locally Stored Models](Locally-Stored-Models)
+* [Server Models](Server-Models)
+* [Events and Actions in Model Injection](Events-and-Actions-in-Model-Injection)
 * Extensions

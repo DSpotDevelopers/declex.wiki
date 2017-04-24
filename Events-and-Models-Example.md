@@ -8,8 +8,6 @@ This is our User Model:
     baseUrl="http://app.user-friends.com",
     get="/friends/{query}"
 )
-@UseModel
-@EBean
 public class User extends Model {
     int remote_id;  //ID of the user in the server
 
@@ -38,7 +36,6 @@ public class User extends Model {
 And the code for our activity:
 
 ```java
-@UseEventBus
 @EActivity(R.layout.activity_main)
 public class EnhancedActivity extends Activity {
     @Model(query="current=1")

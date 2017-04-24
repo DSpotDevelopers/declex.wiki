@@ -8,7 +8,6 @@ But instead of words, let's see this in an example... Most of us have implemente
 
 ```java
 @UseFacebookSDK(modelClass=User.class)
-@UseEventBus
 @EActivity(R.layout.activity_login)
 public class LoginActivity extends Activity {
 
@@ -38,7 +37,7 @@ And there's more, all the data of the logged user is stored in a model automatic
 public class MainActivity extends Activity {
 
     @Model
-    @Populator
+    @Populate
     User user;
 
 }
@@ -49,7 +48,7 @@ This code is enough to display all the user information in the MainActivity (use
 ***
 
 DecleX stands over 4 Pillars: 
-  * **[Views Population](Populating Views) and [Data Recollection](Recollecting Data)**
+  * **[Populating Views](Populating-Views) and [Recollecting Data](Recollecting-Data)**
   * **[Actions](Actions)**. 
   * [**Models**](Models)
   * [**Events**](Events)

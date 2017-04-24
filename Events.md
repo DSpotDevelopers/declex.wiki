@@ -33,7 +33,6 @@ Manually events can be also created:
 
 ```java
 @UseEvents
-@EBean
 public class SomethingHappened {
     String fieldName;
 }

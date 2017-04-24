@@ -4,8 +4,6 @@ This is the User Model
 
 ```java
 @LocalDBModel
-@UseModel
-@EBean
 public class User extends Model {
     @Column String name;
     @Column String email;
@@ -19,6 +17,7 @@ Now we can inject this model in any Enhanced View, here is an example in an Enha
 ```java
 @EActivity(R.layout.activity_main)
 public class EnhancedActivity extends Activity {
+
     @Model
     User_ user;
 
@@ -43,8 +42,10 @@ By default, when an User is injected from the Local DB, the first founded field 
 ```java
 @EActivity(R.layout.activity_main)
 public class ImageActivity extends Activity {
+
     @Model(query="age > 24");
     User_ user;
+
 }
 ```
 
@@ -53,8 +54,10 @@ If you want to get a set of users, not only one, you can do it simply using a Li
 ```java
 @EActivity(R.layout.activity_main)
 public class ImageActivity extends Activity {
+
     @Model(query="age > 24");
     List<User_> users;
+
 }
 ```
 
@@ -63,8 +66,10 @@ you can order also your elements:
 ```java
 @EActivity(R.layout.activity_main)
 public class ImageActivity extends Activity {
+
     @Model(query="age > 24", orderBy="name DESC");
     List<User_> users;
+
 }
 ```
 
@@ -73,8 +78,10 @@ if you want to create a more complex query, you can make a direct select over th
 ```java
 @EActivity(R.layout.activity_main)
 public class ImageActivity extends Activity {
+
     @Model(query="SELECT * FROM users WHERE age BETWEEN 24 AND 29 ORDER BY age");
     List<User_> users;
+
 }
 ```
 
@@ -83,6 +90,7 @@ And of course, you can use the formatted sintax for the query to access to any f
 ```java
 @EActivity(R.layout.activity_main)
 public class ImageActivity extends Activity {
+
     @Model(query="SELECT * FROM users WHERE age BETWEEN {getMinAge()} AND {getMaxAge()} ORDER BY age");
     List<User_> users;
 
@@ -90,10 +98,10 @@ public class ImageActivity extends Activity {
         //Returns the minimum age
     }
 
-
     public int getMaxAge() {
         //Returns the maximum age
     }
+
 }
 ```
 

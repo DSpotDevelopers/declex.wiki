@@ -35,9 +35,6 @@
         )
     }
 )
-
-@EBean
-@UseModel
 public class User extends BaseModel {
     @Model
     static Token_ token;

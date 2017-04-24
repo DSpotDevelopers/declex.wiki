@@ -2,7 +2,6 @@ Actions can be easily programmed, here is shown an action to Wait for a specific
 
 ```java
 @ActionFor(value = "Wait")
-@EBean
 public class WaitActionHolder  {
 
     private CountDownTimer countDownTimer;
@@ -68,4 +67,4 @@ Ex. [Recollect] (https://github.com/smaugho/declex/blob/master/declex-api/src/co
 **See Also:**
 
 * [Actions](Actions)
-* [Built-In Actions](Built-In Actions)
+* [Built-In Actions](Built-In-Actions)
