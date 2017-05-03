@@ -1,4 +1,4 @@
-07/03/2017: [**DecleX 1.2.1 is available now**](https://github.com/smaugho/declex/releases/tag/1.2.1)
+03/05/2017: [**DecleX 1.3 is available now**](https://github.com/smaugho/declex/releases/tag/1.3)
 * [Home](Home)
 * [Examples](Examples)
 * [Models](Models)
