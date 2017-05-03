@@ -1,12 +1,8 @@
 Actions permit to write easy to understand and clean code in java, adding simplicity to the code, and writing effectively much less code than with any library that can be created by any traditional method.
 
-## Using Actions
+## Using Action Syntax
 
-Action language can be used only with methods or fields annotated with:
-
-* @Action
-* @AfterInject, @AfterViews (only for fields)
-* @Click, @LongClick, @Touch, @ItemClick, @ItemLongClick, @CheckedChange, @FocusChange, @EditorAction
+Action Syntax can be used in any classed with an Enhanced Annotation (Ex. @EActivity, @EFragment, @EBean, ...). They cannot be used in some data structures (like inside loops), inside Anonymous Classes, or in "private" or "static" methods.
 
 To access easily to the actions, it is recommended to include the Action model statically:
 
@@ -23,7 +19,7 @@ The field name can be:
 ### A method
 
 ```java
-@Action
+@RunWith
 $FragmentLogin onCreate;
 ```
 
@@ -180,9 +176,9 @@ void showInformation(String information) {
 
 ### Actions Limitations
 
-* Actions can be used only in the method body, code blocks, and blocks withing If's and Try's statements.
-* If's statements should be declared in blocks, { }, as well as the `else` clause.
+* Cannot be used in classes that are not annotated with an Enhanced Annotation (Ex. @EActivity, @EFragment, @EBean, ...)
 * Actions cannot be used inside methods of Anonymous classes.
+* Actions cannot be used in "private" or "static" methods.
 
 **See Also:**
 
