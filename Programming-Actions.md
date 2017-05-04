@@ -35,7 +35,6 @@ public class WaitActionHolder  {
 In the code, this action will be called simply like this:
 
 ```java
-@Action
 void waitAndDoSomething() {
     $Wait(2500);
     doSomething();
