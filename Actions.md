@@ -35,7 +35,7 @@ $InformationFragment btnLogin;
 
 ### An event
 ```java
-@Action
+@RunWith
 $EventReceivedFragment onMessageReceived;
 ```
 
@@ -103,7 +103,6 @@ All the actions are a sequence of statements, that is triggered by the Action id
 @Model
 Information info;
 
-@Action
 void sendInfo() {
     $AlertDialog().message("Want to send the information")
         .positiveButton("Yes").negativeButton("No");
@@ -127,7 +126,6 @@ Sometimes, is required to executed to actions in parallel, for this, a block of 
 >Ex.: Send information in parallel to a server
 
 ```java
-@Action
 void sendInfo() {
     $AlertDialog().message("Press continue to send all the information").positiveButton("Continue");
     
@@ -168,7 +166,6 @@ The [Formatted Syntax](Formatted-Syntax) can be used in most of the methods in a
 Ex.:
 
 ```java
-@Action
 void showInformation(String information) {
     $AlertDialog().message("The received information is {information}");
 }
