@@ -54,7 +54,7 @@ It is recommended to declare this methods as protected (or without modifier) in 
 ## Parameters Annotations
 
 * `@Field`: Indicates that the parameter should be a field in the class that is using the action. Ex. [Recollect] (https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/RecollectActionHolder.java)
-* `@FormattedExpression`: Marks the parameter as a formatted expression, so the [Formatted Syntax](Formatted Syntax) can be used. Ex. [$Toast](https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/ToastActionHolder.java)
+* `@FormattedExpression`: Marks the parameter as a formatted expression, so the [Formatted Syntax](Formatted-Syntax) can be used. Ex. [$Toast](https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/ToastActionHolder.java)
 * `@Assignable(value: String)`: indicates a method that will be used to assign to the parameter a value. Ex. [$ProgressDialog] (https://github.com/smaugho/declex/blob/master/declex-api/src/com/dspot/declex/api/action/builtin/ProgressDialogActionHolder.java)
 
 ## Processors
