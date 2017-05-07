@@ -24,13 +24,13 @@ MyModel myModel;
 
 **Parameters**:
 
-> A parameter to the injection process, this parameters supports [Formatted Syntax](Formatted Syntax)
+> A parameter to the injection process, this parameters supports [Formatted Syntax](Formatted-Syntax)
 ```java
 String query() default "";
 ```
 ***
 
-> A parameter to the injection process, this parameters supports [Formatted Syntax](Formatted Syntax)
+> A parameter to the injection process, this parameters supports [Formatted Syntax](Formatted-Syntax)
 ```java
 String orderBy() default "";
 ```
@@ -48,7 +48,7 @@ boolean asyncPut() default true;
 ```
 ***
 
-> The field will be loaded lazily, this method generate a getter for the field, in order to be accessed, it can be done with a reference to the enhanced view, using "get" + the name of the field starting with capital letter.
+> The field will be loaded lazily, this method generates a getter for the field, in order to be accessed, it can be done with a reference to the enhanced view, using "get" + the name of the field starting with capital letter, or you can simply load the model with the action [$LoadModel](Built-In-Actions#model-operations)
 ```java
 boolean lazy() default false;
 ```
