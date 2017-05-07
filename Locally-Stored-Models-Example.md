@@ -37,7 +37,7 @@ public class EnhancedActivity extends Activity {
 
 ### Let's query ###
 
-By default, when an User is injected from the Local DB, the first founded field is used. This is very useful if you want to store only an instance of the current user using the application... But let's say that you have in your DB a list of Users and you want to query only one of them satisfying a specific condition, let's do it like
+By default, when an User is injected from the Local DB, the first founded field is used. This is very useful if you want to store only an instance of the current user using the application... But let's say you have in your DB a list of Users and you want to query only one of them satisfying a specific condition, let's do it like
 
 ```java
 @EActivity(R.layout.activity_main)
@@ -85,7 +85,7 @@ public class ImageActivity extends Activity {
 }
 ```
 
-And of course, you can use the formatted sintax for the query to access to any function or field.
+And of course, you can use the [Formatted Syntax](Formatted-Syntax) for the query to access to any function or field.
 
 ```java
 @EActivity(R.layout.activity_main)
