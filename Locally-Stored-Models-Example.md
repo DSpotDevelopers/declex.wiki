@@ -1,4 +1,4 @@
-In this Example, let's use @LocalDBModel to create an User Model, store it in SQLite and reloaded.
+In this Example, let's use @LocalDBModel to create an User Model, store it in SQLite and reload it.
 
 This is the User Model
 
