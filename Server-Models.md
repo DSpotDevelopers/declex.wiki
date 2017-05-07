@@ -133,6 +133,7 @@ RequestMethod method() default RequestMethod.Default;
 To debug or get more information of the specific request made to the server, it can be declared a static method that takes as a parameter the Response object from the server
 
 ```java
+@ServerModel
 static void getResponse(Response response) {
    //Do something with the response
 }
