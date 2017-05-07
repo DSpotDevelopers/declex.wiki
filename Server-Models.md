@@ -11,7 +11,7 @@ public class MyModel extends Model {
 ```
 
 Parameters:
-> The base url to the REST Api to be used. This parameter supports [Formatted Syntax](Formatted Syntax).
+> The base url to the REST Api to be used. This parameter supports [Formatted Syntax](Formatted-Syntax).
 ```java
 String baseUrl();
 ``` 
