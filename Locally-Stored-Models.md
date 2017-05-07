@@ -1,4 +1,4 @@
-These models are annotated with @LocalDBModel, they will be automatically loaded and stored to an SQLite databes using ActiveAndroid library.
+These models are annotated with @LocalDBModel, they will be automatically loaded and stored to SQLite database using ActiveAndroid ORM library.
 
 They should extend from the class com.activeandroid.Model:
 
@@ -15,6 +15,13 @@ Parameters:
 String table() default "";
 ``` 
 ***  
+
+> Default query to be used if not other query is provided to inject the model.
+```java
+String defaultQuery() default "";
+``` 
+***  
+
 
 ## Parameters to the injection using @Model:
 
