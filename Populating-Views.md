@@ -201,7 +201,7 @@ When a Populator is applied to a Model, if any Event or Action is used to Load o
 User user;
 ```
 
-See also [Events and Actions in Model Injection](Events and Actions in Model Injection)
+See also [Events and Actions in Model Injection](Events-and-Actions-in-Model-Injection)
 
 ### Populating properties
 
