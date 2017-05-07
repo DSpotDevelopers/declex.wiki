@@ -79,6 +79,13 @@ void initializeModel(Model_ model, String query) {
 }
 ```
 
+### **Useful methods to manage Models** ###
+
+ + **exists()**
+
+After injecting a model, it is a common situation to ask if it "existed", this means it was injected from SQLite, Network, Preferences; and not that it was simply instantiated because it didn't exist before.
+
+
 **Example:**
 
 * [Models Example](Models-Example)
