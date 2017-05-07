@@ -57,4 +57,4 @@ We’ve used many Open Source Libraries, first of all [AndroidAnnotations](https
 
 >Important! This documentation should be read in conjuction to <a href="https://github.com/excilys/androidannotations/wiki" target="_blank">AndroidAnnotations documentation</a>, because it is an important part of DecleX library as well.
 >
->Important! DecleX is fully compatible with AndroidAnnotations 4.2.0
+>Important! DecleX is fully compatible with AndroidAnnotations 4.3.0
