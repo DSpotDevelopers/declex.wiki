@@ -1,4 +1,4 @@
-Models are Enhanced Beans, so they should be annotated with @EBean plus the declaration to make it a model @UseModel. 
+Models are Enhanced Beans which depends on @UseModel. 
 
 
 Basic usage:
@@ -13,7 +13,7 @@ public class MyModel {
 
 ### **Models injections** ###
 
-Once that you annotate your models you can use them in any AndroidAnnotations Enhanced Component.
+Once you annotate your models you can inject them in any AndroidAnnotations Enhanced Component.
 
 Basic model injection:
 
