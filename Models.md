@@ -1,5 +1,4 @@
-Models are Enhanced Beans which depends on @UseModel. 
-
+Models are Enhanced Beans which depends on @UseModel. The need of having a @Mode, it's to be able to pass parameters to the injection process. 
 
 Basic usage:
 
