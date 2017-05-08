@@ -27,3 +27,4 @@
   + [Cache Service](Cache-Service)
 * Articles
   + [Dependency Injection Into Views in Android with DecleX](https://android.jlelse.eu/dependency-injection-into-views-in-android-with-declex-5e7b6537c3a2)
+  + [Action Syntax in DecleX, an elegant code, easier to read and write](https://medium.com/@smaugho/action-syntax-in-declex-an-elegant-code-easier-to-read-and-write-3985a5bd9145)
