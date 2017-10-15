@@ -23,7 +23,8 @@ String get() default "";
 ``` 
 ***  
 
-> Headers to be passed to the routes specified in the "get" parameter.
+> Headers to be passed to the routes specified in the "get" parameter. This parameter supports [Formatted Syntax](Formatted Syntax).
+>  Headers should be separated by "=" or ":". 
 ```java
 String[] getHeaders() default {""};
 ``` 
@@ -36,6 +37,7 @@ String post() default {""};
 ***  
 
 > Headers to be passed to the routes specified in the "post" parameter. This parameter supports [Formatted Syntax](Formatted Syntax).
+>  Headers should be separated by "=" or ":".
 ```java
 String[] postHeaders() default {""};
 ``` 
